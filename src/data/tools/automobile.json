@@ -1,13 +1,13 @@
 [
   {
     "name": "can-utils",
-    "version": "1304.834ceef",
+    "version": "1325.8425c53",
     "description": "Linux-CAN / SocketCAN user space applications.",
     "url": "https://github.com/linux-can/can-utils",
     "groups": [
       "automobile"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "canalyzat0r",

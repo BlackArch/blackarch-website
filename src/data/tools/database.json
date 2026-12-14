@@ -7,7 +7,7 @@
     "groups": [
       "database"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "getsids",
@@ -22,12 +22,12 @@
   {
     "name": "metacoretex",
     "version": "0.8.0",
-    "description": "MetaCoretex is an entirely JAVA vulnerability scanning framework for databases.",
+    "description": "An entirely JAVA vulnerability scanning framework for databases.",
     "url": "http://metacoretex.sourceforge.net/",
     "groups": [
       "database"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "mysql2sqlite",

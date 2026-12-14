@@ -189,18 +189,18 @@
       "binary",
       "windows"
     ],
-    "updated": "2017-06-28"
+    "updated": "2026-12-02"
   },
   {
     "name": "cpp2il",
-    "version": "2022.0.7.r17.g20ccab2",
+    "version": "2022.1.0.pre.release.21.r158.ge57e5d5",
     "description": "A tool to reverse unity's IL2PP toolchain",
     "url": "https://github.com/SamboyCoding/Cpp2IL",
     "groups": [
       "binary",
       "reversing"
     ],
-    "updated": "2023-11-12"
+    "updated": "2026-11-30"
   },
   {
     "name": "detect-it-easy",
@@ -272,13 +272,13 @@
   },
   {
     "name": "elfparser",
-    "version": "7.39d21ca",
+    "version": "1.4.0.r0.g39d21ca",
     "description": "Cross Platform ELF analysis.",
     "url": "https://github.com/jacob-baines/elfparser",
     "groups": [
       "binary"
     ],
-    "updated": "2019-05-14"
+    "updated": "2026-12-13"
   },
   {
     "name": "eresi",
@@ -402,17 +402,17 @@
       "binary",
       "code-audit"
     ],
-    "updated": "2018-10-03"
+    "updated": "2026-12-01"
   },
   {
     "name": "loadlibrary",
-    "version": "104.c40033b",
+    "version": "111.dd69ddb",
     "description": "Porting Windows Dynamic Link Libraries to Linux.",
     "url": "https://github.com/taviso/loadlibrary",
     "groups": [
       "binary"
     ],
-    "updated": "2022-01-30"
+    "updated": "2026-11-22"
   },
   {
     "name": "manticore",
@@ -447,14 +447,14 @@
   },
   {
     "name": "oledump",
-    "version": "0.0.81",
+    "version": "0.0.85",
     "description": "Analyze OLE files (Compound File Binary Format). These files contain streams of data. This tool allows you to analyze these streams.",
     "url": "https://blog.didierstevens.com/programs/oledump-py/",
     "groups": [
       "binary",
       "malware"
     ],
-    "updated": "2026-01-13"
+    "updated": "2026-12-05"
   },
   {
     "name": "packerid",
@@ -558,13 +558,13 @@
   },
   {
     "name": "qbdi",
-    "version": "v0.12.1.r12.g3318580",
+    "version": "v0.12.1.r61.gf0f3574",
     "description": "A Dynamic Binary Instrumentation framework based on LLVM.",
     "url": "https://github.com/QBDI/QBDI",
     "groups": [
       "binary"
     ],
-    "updated": "2026-08-24"
+    "updated": "2026-12-12"
   },
   {
     "name": "quickscope",
@@ -643,14 +643,14 @@
   },
   {
     "name": "triton",
-    "version": "4440.0ff03150",
+    "version": "4457.c1e57f01",
     "description": "A Dynamic Binary Analysis (DBA) framework.",
     "url": "https://github.com/JonathanSalwan/Triton",
     "groups": [
       "binary",
       "reversing"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-05"
   },
   {
     "name": "veles",
@@ -666,14 +666,14 @@
   },
   {
     "name": "wcc",
-    "version": "v0.0.11.r34.gdced7e9",
+    "version": "v0.0.14.r58.g1c63749",
     "description": "The Witchcraft Compiler Collection.",
     "url": "https://github.com/endrazine/wcc",
     "groups": [
       "binary",
       "misc"
     ],
-    "updated": "2025-09-20"
+    "updated": "2026-12-13"
   },
   {
     "name": "wxhexeditor",

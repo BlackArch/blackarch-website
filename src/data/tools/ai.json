@@ -1,14 +1,14 @@
 [
   {
     "name": "adversarial-robustness-toolbox",
-    "version": "1.20.1.r258.ge8cfffd",
+    "version": "1.20.1.r436.g2b46257",
     "description": "Python Library for Machine Learning Security.",
     "url": "https://github.com/Trusted-AI/adversarial-robustness-toolbox",
     "groups": [
       "ai",
       "defensive"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "aimap",
@@ -22,6 +22,17 @@
       "networking"
     ],
     "updated": "2026-04-21"
+  },
+  {
+    "name": "artex",
+    "version": "0.7.1",
+    "description": "LLM multi-agent autonomous penetration testing platform with a web console.",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "groups": [
+      "ai",
+      "automation"
+    ],
+    "updated": "2026-12-06"
   },
   {
     "name": "cai",
@@ -47,14 +58,14 @@
   },
   {
     "name": "deepzero",
-    "version": "deepzero.v0.4.0.r4.g1bf1818",
+    "version": "deepzero.v0.5.1.r0.gd31be0a",
     "description": "Find zero-days while you sleep. An automated vulnerability research framework.",
     "url": "https://github.com/416rehman/DeepZero",
     "groups": [
       "ai",
       "automation"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-11-30"
   },
   {
     "name": "evil-opencode",
@@ -68,24 +79,24 @@
   },
   {
     "name": "garak",
-    "version": "0.17.1.r31.g4b7761c",
+    "version": "0.18.0.r33.gaaa5246",
     "description": "The LLM vulnerability scanner.",
     "url": "https://github.com/NVIDIA/garak",
     "groups": [
       "ai",
       "scanner"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "giskard",
-    "version": "3.0.1.r32.g9a30fc3",
+    "version": "3.0.1.r75.gdd2c9a2",
     "description": "Evaluation, testing and vulnerability scanning framework for AI agents.",
     "url": "https://github.com/Giskard-AI/giskard-oss",
     "groups": [
       "ai"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "medusa-ai",
@@ -98,6 +109,20 @@
       "scanner"
     ],
     "updated": "2026-10-25"
+  },
+  {
+    "name": "pentestswarm",
+    "version": "v0.3.7.r427.gf21dce5",
+    "description": "Autonomous AI-agent penetration testing.",
+    "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+    "groups": [
+      "ai",
+      "exploitation",
+      "scanner",
+      "automation",
+      "recon"
+    ],
+    "updated": "2026-12-12"
   },
   {
     "name": "promptfoo",

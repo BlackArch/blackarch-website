@@ -141,14 +141,14 @@
   },
   {
     "name": "fluxion",
-    "version": "v6.32.r8.gf064d24",
+    "version": "v6.39.r0.g616df97",
     "description": "A security auditing and social-engineering research tool.",
     "url": "https://github.com/FluxionNetwork/fluxion",
     "groups": [
       "social",
       "wireless"
     ],
-    "updated": "2026-09-28"
+    "updated": "2026-11-15"
   },
   {
     "name": "genisys",
@@ -191,6 +191,17 @@
       "social"
     ],
     "updated": "2024-10-06"
+  },
+  {
+    "name": "helix-osint",
+    "version": "5.0.0",
+    "description": "OSINT username checker that verifies every hit live and maps how the accounts connect.",
+    "url": "https://github.com/thalha-a9/helix",
+    "groups": [
+      "social",
+      "recon"
+    ],
+    "updated": "2026-12-06"
   },
   {
     "name": "hemingway",
@@ -269,20 +280,20 @@
   },
   {
     "name": "maigret",
-    "version": "0.6.5",
+    "version": "0.6.7",
     "description": "OSINT username checker. Collect a dossier on a person by username from a huge number of sites.",
     "url": "https://github.com/soxoj/maigret",
     "groups": [
       "social",
       "recon"
     ],
-    "updated": "2026-10-24"
+    "updated": "2026-12-03"
   },
   {
     "name": "mailcat",
     "version": "0.1.1",
     "description": "The only cat who can find existing email addresses by nickname.",
-    "url": "https://github.com/sharsil/mailcat/",
+    "url": "https://github.com/sharsil/mailcat",
     "groups": [
       "social",
       "recon"
@@ -648,13 +659,13 @@
   },
   {
     "name": "whatsmyname",
-    "version": "2934.0021b59",
+    "version": "2936.abcb19d",
     "description": "Tool to perform user and username enumeration on various websites.",
     "url": "https://github.com/WebBreacher/WhatsMyName",
     "groups": [
       "social",
       "recon"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-11-15"
   }
 ]

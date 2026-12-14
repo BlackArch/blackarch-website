@@ -38,7 +38,7 @@
     "groups": [
       "mobile"
     ],
-    "updated": "2025-11-24"
+    "updated": "2026-12-02"
   },
   {
     "name": "android-sdk",
@@ -48,7 +48,7 @@
     "groups": [
       "mobile"
     ],
-    "updated": "2017-11-18"
+    "updated": "2026-12-02"
   },
   {
     "name": "android-udev-rules",
@@ -189,7 +189,7 @@
       "mobile",
       "backdoor"
     ],
-    "updated": "2018-10-03"
+    "updated": "2026-12-01"
   },
   {
     "name": "backhack",
@@ -243,7 +243,7 @@
       "mobile",
       "binary"
     ],
-    "updated": "2019-12-24"
+    "updated": "2026-12-01"
   },
   {
     "name": "drozer",
@@ -280,7 +280,7 @@
   },
   {
     "name": "frida-ios-dump",
-    "version": "62.8395374",
+    "version": "64.42c933a",
     "description": "Pull decrypted ipa from jailbreak device.",
     "url": "https://github.com/AloneMonkey/frida-ios-dump",
     "groups": [
@@ -288,7 +288,7 @@
       "reversing",
       "binary"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-11-15"
   },
   {
     "name": "ghost",
@@ -309,7 +309,7 @@
     "groups": [
       "mobile"
     ],
-    "updated": "2025-04-29"
+    "updated": "2026-12-02"
   },
   {
     "name": "kalibrate-rtl",
@@ -332,7 +332,7 @@
       "automation",
       "binary"
     ],
-    "updated": "2018-09-30"
+    "updated": "2026-12-01"
   },
   {
     "name": "mara-framework",
@@ -348,13 +348,13 @@
   },
   {
     "name": "mobsf",
-    "version": "v4.6.4.r15.gb310497",
+    "version": "v4.7.1.r14.g26909d3",
     "description": "An intelligent, all-in-one open source mobile application (Android/iOS) automated pen-testing framework capable of performing static, dynamic analysis and web API testing.",
     "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
     "groups": [
       "mobile"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "needle",
@@ -511,7 +511,7 @@
       "mobile",
       "code-audit"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "truegaze",

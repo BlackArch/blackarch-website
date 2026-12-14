@@ -40,7 +40,7 @@
       "cracker",
       "forensic"
     ],
-    "updated": "2018-11-29"
+    "updated": "2026-12-02"
   },
   {
     "name": "against",
@@ -106,13 +106,13 @@
   },
   {
     "name": "bkcrack",
-    "version": "v1.8.1.r53.g980b9ad",
+    "version": "v1.8.1.r68.gee93f35",
     "description": "Crack legacy zip encryption with Biham and Kocher known plaintext attack.",
     "url": "https://github.com/kimci86/bkcrack",
     "groups": [
       "cracker"
     ],
-    "updated": "2026-09-28"
+    "updated": "2026-12-05"
   },
   {
     "name": "bkhive",
@@ -761,7 +761,7 @@
     "name": "keimpx",
     "version": "300.37190f4",
     "description": "Tool to verify the usefulness of credentials across a network over SMB.",
-    "url": "http://code.google.com/p/keimpx/",
+    "url": "https://code.google.com/archive/p/keimpx",
     "groups": [
       "cracker"
     ],
@@ -865,7 +865,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2018-10-03"
+    "updated": "2026-12-01"
   },
   {
     "name": "morxcoinpwn",
@@ -875,7 +875,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2018-10-03"
+    "updated": "2026-12-01"
   },
   {
     "name": "morxcrack",
@@ -951,7 +951,7 @@
       "cracker",
       "crypto"
     ],
-    "updated": "2019-09-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "onesixtyone",
@@ -1084,7 +1084,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2019-01-23"
+    "updated": "2026-12-02"
   },
   {
     "name": "php-rfi-payload-decoder",
@@ -1135,7 +1135,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2026-05-04"
+    "updated": "2026-12-02"
   },
   {
     "name": "pwcrack",
@@ -1193,7 +1193,7 @@
     "name": "rdesktop-brute",
     "version": "1.5.0",
     "description": "It connects to windows terminal servers - Bruteforce patch included.",
-    "url": "http://www.rdesktop.org/",
+    "url": "https://www.rdesktop.org/",
     "groups": [
       "cracker"
     ],
@@ -1271,7 +1271,7 @@
       "cracker",
       "forensic"
     ],
-    "updated": "2018-11-29"
+    "updated": "2026-12-02"
   },
   {
     "name": "samdump2",
@@ -1291,7 +1291,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "shreder",
@@ -1402,7 +1402,7 @@
     "name": "ssh-privkey-crack",
     "version": "0.4",
     "description": "A SSH private key cracker.",
-    "url": "https://code.google.com/p/lusas/",
+    "url": "https://code.google.com/archive/p/lusas",
     "groups": [
       "cracker"
     ],
@@ -1449,7 +1449,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2018-12-18"
+    "updated": "2026-12-02"
   },
   {
     "name": "sslnuke",

@@ -3,7 +3,7 @@
     "name": "asp-audit",
     "version": "2BETA",
     "description": "An ASP fingerprinting tool and vulnerability scanner.",
-    "url": "http://seclists.org/basics/2006/Sep/128",
+    "url": "https://seclists.org/basics/2006/Sep/128",
     "groups": [
       "fingerprint",
       "scanner",
@@ -79,13 +79,13 @@
   },
   {
     "name": "fpdns",
-    "version": "109.655bfa7",
+    "version": "20190131.r10.g655bfa7",
     "description": "Program that remotely determines DNS server versions.",
     "url": "https://github.com/kirei/fpdns",
     "groups": [
       "fingerprint"
     ],
-    "updated": "2025-07-18"
+    "updated": "2026-12-10"
   },
   {
     "name": "ftpmap",
@@ -174,11 +174,11 @@
       "fingerprint",
       "networking"
     ],
-    "updated": "2018-11-25"
+    "updated": "2026-12-02"
   },
   {
     "name": "nerva",
-    "version": "v1.84.0.r0.gea00df8",
+    "version": "v1.94.0.r0.gc5e8954",
     "description": "Fast service fingerprinting CLI for 170+ protocols (TCP/UDP/SCTP).",
     "url": "https://github.com/praetorian-inc/nerva",
     "groups": [
@@ -186,7 +186,7 @@
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "nimbostratus",
@@ -238,7 +238,7 @@
     "groups": [
       "fingerprint"
     ],
-    "updated": "2025-07-18"
+    "updated": "2026-12-10"
   },
   {
     "name": "smtpmap",
@@ -313,7 +313,7 @@
     "groups": [
       "fingerprint"
     ],
-    "updated": "2026-09-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "zgrab2",
@@ -325,6 +325,6 @@
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-02"
   }
 ]

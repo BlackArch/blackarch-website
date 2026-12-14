@@ -11,7 +11,7 @@
   },
   {
     "name": "brakeman",
-    "version": "v8.1.0.r2.g4bfdad0c3",
+    "version": "v8.1.1.r1.gfe761e58f",
     "description": "A static analysis security vulnerability scanner for Ruby on Rails applications.",
     "url": "https://brakemanscanner.org/",
     "groups": [
@@ -20,7 +20,7 @@
       "scanner",
       "webapp"
     ],
-    "updated": "2026-10-24"
+    "updated": "2026-11-22"
   },
   {
     "name": "cflow",
@@ -34,13 +34,13 @@
   },
   {
     "name": "checkov",
-    "version": "3.4.0.r1.g3bdc054cfb",
+    "version": "3.4.14.r1.g375ed1dc5e",
     "description": "Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages.",
     "url": "https://github.com/bridgecrewio/checkov",
     "groups": [
       "code-audit"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-05"
   },
   {
     "name": "cpptest",
@@ -50,7 +50,7 @@
     "groups": [
       "code-audit"
     ],
-    "updated": "2019-05-09"
+    "updated": "2026-12-02"
   },
   {
     "name": "dependency-check",
@@ -116,6 +116,17 @@
     "updated": "2023-08-19"
   },
   {
+    "name": "keyhound",
+    "version": "0.2.0.r2.gc02037b",
+    "description": "High-speed secret, PII, and payment card scanner with in-memory archive support and interactive TUI.",
+    "url": "https://github.com/legitbizXYZ/keyhound",
+    "groups": [
+      "code-audit",
+      "scanner"
+    ],
+    "updated": "2026-12-06"
+  },
+  {
     "name": "local-php-security-checker",
     "version": "v2.1.3.r1.g1d1fdac",
     "description": "A command line tool that checks your PHP application packages with known security vulnerabilities.",
@@ -147,23 +158,23 @@
   },
   {
     "name": "phpstan",
-    "version": "15665.da31e27d3",
+    "version": "16142.f7c7e13776",
     "description": "PHP Static Analysis Tool - discover bugs in your code without running it.",
     "url": "https://github.com/phpstan/phpstan",
     "groups": [
       "code-audit"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "pscan",
     "version": "1.3",
-    "description": "A limited problem scanner for C source files",
+    "description": "A limited problem scanner for C source files.",
     "url": "https://deployingradius.com/pscan/",
     "groups": [
       "code-audit"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "rats",
@@ -177,13 +188,13 @@
   },
   {
     "name": "semgrep",
-    "version": "1.183.0",
+    "version": "1.186.0",
     "description": "Lightweight static analysis for many languages.",
     "url": "https://pypi.org/project/semgrep/",
     "groups": [
       "code-audit"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-11-22"
   },
   {
     "name": "slither",
@@ -250,14 +261,14 @@
   },
   {
     "name": "trufflehog",
-    "version": "v3.99.7.r9.g421026a65",
+    "version": "v3.100.1.r48.g0818c00ed",
     "description": "Searches through git repositories for high entropy strings, digging deep into commit history.",
     "url": "https://github.com/trufflesecurity/trufflehog",
     "groups": [
       "code-audit",
       "recon"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
   },
   {
     "name": "whispers",
@@ -288,26 +299,26 @@
     "groups": [
       "code-audit"
     ],
-    "updated": "2019-07-25"
+    "updated": "2026-12-02"
   },
   {
     "name": "yasca",
     "version": "2.1",
     "description": "Multi-Language Static Analysis Toolset.",
-    "url": "http://www.scovetta.com/yasca.html",
+    "url": "https://sourceforge.net/projects/yasca/files/Yasca%202.x/",
     "groups": [
       "code-audit"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "zarn",
-    "version": "0.0.9.r146.gcf91492",
+    "version": "0.0.9.r149.gb7cc92d",
     "description": "A lightweight static security analysis tool for modern Perl Apps.",
     "url": "https://github.com/htrgouvea/zarn",
     "groups": [
       "code-audit"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-11-30"
   }
 ]

@@ -3,7 +3,7 @@
     "name": "above",
     "version": "v2.8.1.r0.g313f550",
     "description": "Network Protocols Sniffer.",
-    "url": "https://github.com/caster0x00/Above",
+    "url": "https://github.com/ifritnoises/above",
     "groups": [
       "sniffer",
       "scanner",
@@ -120,7 +120,7 @@
     "groups": [
       "sniffer"
     ],
-    "updated": "2017-06-03"
+    "updated": "2026-12-02"
   },
   {
     "name": "httpry",
@@ -140,7 +140,7 @@
     "groups": [
       "sniffer"
     ],
-    "updated": "2026-09-14"
+    "updated": "2026-12-02"
   },
   {
     "name": "hubbit-sniffer",
@@ -192,7 +192,7 @@
     "groups": [
       "sniffer"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "mfsniffer",
@@ -202,7 +202,7 @@
     "groups": [
       "sniffer"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "mitmer",
@@ -271,13 +271,13 @@
   },
   {
     "name": "passivedns",
-    "version": "297.be48a8e",
+    "version": "325.27d29e1",
     "description": "A network sniffer that logs all DNS server replies for use in a passive DNS setup.",
     "url": "https://github.com/gamelinux/passivedns",
     "groups": [
       "sniffer"
     ],
-    "updated": "2024-06-01"
+    "updated": "2026-11-15"
   },
   {
     "name": "pcapteller",

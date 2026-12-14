@@ -127,7 +127,7 @@
       "decompiler",
       "misc"
     ],
-    "updated": "2019-02-10"
+    "updated": "2026-12-01"
   },
   {
     "name": "pcode2code",
@@ -162,14 +162,14 @@
   },
   {
     "name": "recaf",
-    "version": "4.0.0.alpha.r594.gd5888cd",
+    "version": "4.0.0.alpha.r727.g90d1713",
     "description": "Modern Java bytecode editor.",
     "url": "https://github.com/Col-E/Recaf",
     "groups": [
       "decompiler",
       "reversing"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "rej",
@@ -195,12 +195,12 @@
   },
   {
     "name": "shuji",
-    "version": "0.8.0.r141.ge7bce98",
+    "version": "0.8.0.r149.ged2f52e",
     "description": "Reverse engineering JavaScript and CSS sources from sourcemaps.",
     "url": "https://github.com/paazmaya/shuji",
     "groups": [
       "decompiler"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-11-30"
   }
 ]

@@ -40,7 +40,7 @@
       "windows",
       "exploitation"
     ],
-    "updated": "2019-01-24"
+    "updated": "2026-12-01"
   },
   {
     "name": "analyzepesig",
@@ -79,7 +79,7 @@
       "sniffer",
       "recon"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "backorifice",
@@ -90,7 +90,7 @@
       "windows",
       "backdoor"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "browselist",
@@ -135,7 +135,7 @@
       "windows",
       "cracker"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "certi",
@@ -168,7 +168,7 @@
       "cracker",
       "crypto"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "chromensics",
@@ -179,7 +179,7 @@
       "windows",
       "forensic"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "conpass",
@@ -259,7 +259,7 @@
       "windows",
       "webapp"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "dnspy",
@@ -307,7 +307,7 @@
       "windows",
       "cracker"
     ],
-    "updated": "2019-12-24"
+    "updated": "2026-12-01"
   },
   {
     "name": "dumpusers",
@@ -385,7 +385,7 @@
       "windows",
       "fuzzer"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "finduncommonshares",
@@ -407,7 +407,7 @@
       "recon",
       "fingerprint"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "fred",
@@ -423,7 +423,7 @@
     "name": "fuzztalk",
     "version": "1.0.0.0",
     "description": "An XML driven fuzz testing framework that emphasizes easy extensibility and reusability.",
-    "url": "https://code.google.com/p/fuzztalk",
+    "url": "https://code.google.com/archive/p/fuzztalk",
     "groups": [
       "windows",
       "fuzzer"
@@ -504,7 +504,7 @@
       "crypto",
       "cracker"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "handle",
@@ -532,7 +532,7 @@
     "name": "hexodus",
     "version": "72.69a96f6",
     "description": "Python framework project designed to enumerate and help in Active Directory attacks through Windows protocols like SMB, LDAP, WinRM and other.",
-    "url": "https://github.com/0xdsm/hexodus",
+    "url": "https://github.com/dsssssssm/hexodus",
     "groups": [
       "windows",
       "exploitation",
@@ -572,7 +572,7 @@
       "windows",
       "dos"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "httprecon",
@@ -618,7 +618,7 @@
       "scanner",
       "cracker"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "intercepter-ng",
@@ -632,7 +632,7 @@
       "networking",
       "cracker"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "inzider",
@@ -732,7 +732,7 @@
     "groups": [
       "windows"
     ],
-    "updated": "2018-12-16"
+    "updated": "2026-12-01"
   },
   {
     "name": "malwareanalyser",
@@ -745,7 +745,7 @@
       "defensive",
       "reversing"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "mbenum",
@@ -859,7 +859,7 @@
       "scanner",
       "recon"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "netbus",
@@ -901,7 +901,7 @@
       "windows",
       "wireless"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "nimrm",
@@ -929,12 +929,12 @@
     "name": "nishang",
     "version": "0.7.6",
     "description": "Using PowerShell for Penetration Testing.",
-    "url": "https://code.google.com/p/nishang/",
+    "url": "https://github.com/samratashok/nishang",
     "groups": [
       "windows",
       "misc"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "ntds-decode",
@@ -945,7 +945,7 @@
       "windows",
       "cracker"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "orakelcrackert",
@@ -960,7 +960,7 @@
   },
   {
     "name": "osslsigncode",
-    "version": "750.868d6e9",
+    "version": "828.bccbf37",
     "description": "A small tool that implements part of the functionality of the Microsoft tool signtool.exe.",
     "url": "https://github.com/mtrojnar/osslsigncode",
     "groups": [
@@ -968,7 +968,7 @@
       "binary",
       "automation"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "pafish",
@@ -1038,7 +1038,7 @@
       "forensic",
       "binary"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "php-vulnerability-hunter",
@@ -1073,7 +1073,7 @@
       "scanner",
       "fingerprint"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "pmdump",
@@ -1139,7 +1139,7 @@
       "reversing",
       "binary"
     ],
-    "updated": "2019-01-26"
+    "updated": "2026-12-01"
   },
   {
     "name": "pre2k",
@@ -1247,7 +1247,7 @@
       "windows",
       "recon"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "regreport",
@@ -1284,7 +1284,7 @@
   },
   {
     "name": "roadlib",
-    "version": "511.f7b0c47",
+    "version": "516.e847728",
     "description": "Azure AD and O365 exploration framework.",
     "url": "https://github.com/dirkjanm/ROADtools",
     "groups": [
@@ -1292,11 +1292,11 @@
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "roadoidc",
-    "version": "511.f7b0c47",
+    "version": "516.e847728",
     "description": "Azure AD and O365 exploration framework.",
     "url": "https://github.com/dirkjanm/ROADtools",
     "groups": [
@@ -1304,11 +1304,11 @@
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "roadrecon",
-    "version": "511.f7b0c47",
+    "version": "516.e847728",
     "description": "Azure AD and O365 exploration framework.",
     "url": "https://github.com/dirkjanm/ROADtools",
     "groups": [
@@ -1316,11 +1316,11 @@
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "roadtx",
-    "version": "511.f7b0c47",
+    "version": "516.e847728",
     "description": "Azure AD and O365 exploration framework.",
     "url": "https://github.com/dirkjanm/ROADtools",
     "groups": [
@@ -1328,7 +1328,7 @@
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "rpak",
@@ -1352,7 +1352,7 @@
       "windows",
       "sniffer"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "rpctools",
@@ -1364,17 +1364,17 @@
       "recon",
       "scanner"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "sccmhunter",
-    "version": "v2.0.0.r79.ge32fe74",
+    "version": "v2.0.0.r80.g1c59720",
     "description": "Identifying, profiling, and attacking SCCM related assets in an Active Directory domain.",
     "url": "https://github.com/garrettfoster13/sccmhunter",
     "groups": [
       "windows"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "setowner",
@@ -1402,12 +1402,12 @@
     "name": "shed",
     "version": "2.0.0",
     "description": ".NET runtime inspector.",
-    "url": "https://github.com/enkomio/shed",
+    "url": "https://github.com/enkomio/shed/releases",
     "groups": [
       "windows",
       "reversing"
     ],
-    "updated": "2019-02-09"
+    "updated": "2026-12-02"
   },
   {
     "name": "sigspotter",
@@ -1441,7 +1441,7 @@
       "windows",
       "cracker"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "smbrelay",
@@ -1509,7 +1509,7 @@
       "windows",
       "webapp"
     ],
-    "updated": "2018-11-13"
+    "updated": "2026-12-02"
   },
   {
     "name": "sqlping",
@@ -1532,7 +1532,7 @@
       "windows",
       "webapp"
     ],
-    "updated": "2018-11-13"
+    "updated": "2026-12-02"
   },
   {
     "name": "streamfinder",
@@ -1553,7 +1553,7 @@
       "windows",
       "backdoor"
     ],
-    "updated": "2018-11-13"
+    "updated": "2026-12-02"
   },
   {
     "name": "superscan",
@@ -1579,13 +1579,13 @@
   },
   {
     "name": "targetedkerberoast",
-    "version": "27.ebed079",
+    "version": "30.5857fb4",
     "description": "Kerberoast with ACL abuse capabilities.",
     "url": "https://github.com/ShutdownRepo/targetedkerberoast",
     "groups": [
       "windows"
     ],
-    "updated": "2026-01-13"
+    "updated": "2026-12-13"
   },
   {
     "name": "uacme",
@@ -1606,7 +1606,7 @@
       "windows",
       "cracker"
     ],
-    "updated": "2018-11-13"
+    "updated": "2026-12-02"
   },
   {
     "name": "upnp-pentest-toolkit",
@@ -1619,7 +1619,7 @@
       "recon",
       "fuzzer"
     ],
-    "updated": "2018-11-13"
+    "updated": "2026-12-02"
   },
   {
     "name": "wce",
@@ -1655,7 +1655,7 @@
       "sniffer",
       "networking"
     ],
-    "updated": "2019-12-24"
+    "updated": "2026-12-02"
   },
   {
     "name": "windows-binaries",
@@ -1764,7 +1764,7 @@
       "windows",
       "scanner"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "x64dbg",

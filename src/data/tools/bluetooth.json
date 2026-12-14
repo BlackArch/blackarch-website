@@ -11,6 +11,17 @@
     "updated": "2024-08-09"
   },
   {
+    "name": "blueboy",
+    "version": "3.0.0",
+    "description": "Bluetooth security assessment framework with a lab-gated offensive pack.",
+    "url": "https://github.com/grubberdubber/BlueBoy",
+    "groups": [
+      "bluetooth",
+      "wireless"
+    ],
+    "updated": "2026-12-10"
+  },
+  {
     "name": "bluebugger",
     "version": "0.1",
     "description": "An implementation of the bluebug technique which was discovered by Martin Herfurt.",
@@ -18,7 +29,7 @@
     "groups": [
       "bluetooth"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "bluediving",
@@ -81,7 +92,7 @@
       "bluetooth",
       "scanner"
     ],
-    "updated": "2019-08-24"
+    "updated": "2026-12-01"
   },
   {
     "name": "bluesnarfer",
@@ -101,7 +112,7 @@
     "groups": [
       "bluetooth"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "braces",
@@ -145,7 +156,7 @@
       "bluetooth",
       "cracker"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "btlejack",
@@ -231,14 +242,14 @@
   },
   {
     "name": "sparrow-wifi",
-    "version": "v2.0.r31.gb4f4592",
+    "version": "v2.0.r50.gd3ea46d",
     "description": "Next-Gen GUI-based WiFi and Bluetooth Analyzer.",
     "url": "https://github.com/ghostop14/sparrow-wifi",
     "groups": [
       "bluetooth",
       "wireless"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-11-22"
   },
   {
     "name": "spooftooph",
@@ -262,12 +273,12 @@
   },
   {
     "name": "ubertooth",
-    "version": "2020.12.R1.r35.gc9dfdbd",
+    "version": "2020.12.R1.r36.gd6d7cc6",
     "description": "A 2.4 GHz wireless development board suitable for Bluetooth experimentation. Open source hardware and software. Tools only.",
     "url": "https://github.com/greatscottgadgets/ubertooth",
     "groups": [
       "bluetooth"
     ],
-    "updated": "2026-03-29"
+    "updated": "2026-11-15"
   }
 ]
