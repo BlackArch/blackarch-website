@@ -1,7 +1,7 @@
 [
   {
     "name": "chipsec",
-    "version": "2.0.9.r11.g2545706",
+    "version": "2.1.0.r0.g5141b77",
     "description": "Platform Security Assessment Framework.",
     "url": "https://github.com/chipsec/chipsec",
     "groups": [
@@ -11,7 +11,7 @@
       "scanner",
       "fuzzer"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "dex2jar",

@@ -113,13 +113,13 @@
   },
   {
     "name": "badsecrets",
-    "version": "1.3.0.r4.g66e88a0",
+    "version": "1.3.0.r5.g78176c2",
     "description": "A library for detecting known secrets across many web frameworks.",
     "url": "https://github.com/blacklanternsecurity/badsecrets",
     "groups": [
       "webapp"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-11-15"
   },
   {
     "name": "bbqsql",
@@ -201,18 +201,18 @@
   },
   {
     "name": "bsqlinjector",
-    "version": "14.98c8ce8",
+    "version": "17.a580ba0",
     "description": "Blind SQL injection exploitation tool written in ruby.",
     "url": "https://github.com/enjoiz/BSQLinjector",
     "groups": [
       "webapp",
       "exploitation"
     ],
-    "updated": "2025-04-29"
+    "updated": "2026-11-22"
   },
   {
     "name": "burpsuite",
-    "version": "2026.10.1",
+    "version": "2026.12.2",
     "description": "An integrated platform for attacking web applications (community edition) + SHELLING plugin.",
     "url": "https://portswigger.net/burp/releases",
     "groups": [
@@ -221,7 +221,7 @@
       "scanner",
       "fuzzer"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "c5scan",
@@ -350,7 +350,7 @@
   },
   {
     "name": "cmseek",
-    "version": "387.03a6e7f",
+    "version": "389.78f6782",
     "description": "CMS (Content Management Systems) Detection and Exploitation suite.",
     "url": "https://github.com/Tuhinshubhra/CMSeeK",
     "groups": [
@@ -358,7 +358,7 @@
       "fingerprint",
       "exploitation"
     ],
-    "updated": "2026-07-19"
+    "updated": "2026-11-22"
   },
   {
     "name": "cmsfuzz",
@@ -522,7 +522,7 @@
   },
   {
     "name": "dalfox",
-    "version": "v3.2.4.r76.g4d0c075",
+    "version": "v3.3.0.r248.gb3d5b8d",
     "description": "Powerful open-source XSS scanner and utility focused on automation.",
     "url": "https://github.com/hahwul/dalfox",
     "groups": [
@@ -530,7 +530,7 @@
       "fuzzer",
       "scanner"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "darkdump",
@@ -633,14 +633,14 @@
   },
   {
     "name": "dirsearch",
-    "version": "3033.b45e01bb",
+    "version": "3042.7af7f692",
     "description": "HTTP(S) directory/file brute forcer.",
     "url": "https://github.com/maurosoria/dirsearch",
     "groups": [
       "webapp",
       "scanner"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-05"
   },
   {
     "name": "docem",
@@ -819,7 +819,7 @@
       "defensive",
       "honeypot"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "evine",
@@ -845,7 +845,7 @@
   },
   {
     "name": "eyewitness",
-    "version": "v20230525.1.r207.gc3286fb",
+    "version": "v20230525.1.r212.ge098860",
     "description": "Designed to take screenshots of websites, provide some server header info, and identify default credentials if possible.",
     "url": "https://github.com/ChrisTruncer/EyeWitness",
     "groups": [
@@ -853,7 +853,7 @@
       "recon",
       "misc"
     ],
-    "updated": "2026-01-30"
+    "updated": "2026-12-12"
   },
   {
     "name": "fbht",
@@ -879,7 +879,7 @@
   },
   {
     "name": "feroxbuster",
-    "version": "v2.13.1.r27.gdba16dd",
+    "version": "v2.14.0.r0.gf89b6c6",
     "description": "A fast, simple, recursive content discovery tool written in Rust.",
     "url": "https://github.com/epi052/feroxbuster",
     "groups": [
@@ -887,7 +887,7 @@
       "scanner",
       "fuzzer"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-11-15"
   },
   {
     "name": "ffuf",
@@ -1283,14 +1283,14 @@
   },
   {
     "name": "httpx",
-    "version": "v1.11.0.r59.gbab476e",
+    "version": "v1.11.0.r233.ged4315d",
     "description": "A fast and multi-purpose HTTP toolkit allow to run multiple probers using retryablehttp library.",
     "url": "https://github.com/projectdiscovery/httpx",
     "groups": [
       "webapp",
       "scanner"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "identywaf",
@@ -1317,13 +1317,13 @@
   },
   {
     "name": "interactsh-client",
-    "version": "v1.4.1.r7.gb31a05d",
+    "version": "v1.4.1.r38.ga15fa16",
     "description": "Open-Source Solution for Out of band Data Extraction.",
     "url": "https://github.com/projectdiscovery/interactsh",
     "groups": [
       "webapp"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "ipsourcebypass",
@@ -1390,7 +1390,7 @@
       "webapp",
       "reversing"
     ],
-    "updated": "2019-10-26"
+    "updated": "2026-12-01"
   },
   {
     "name": "jexboss",
@@ -1436,7 +1436,7 @@
       "webapp",
       "fingerprint"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "jooforce",
@@ -1550,14 +1550,14 @@
   },
   {
     "name": "jwt-hack",
-    "version": "v2.6.0.r153.g084ed01",
+    "version": "v2.6.0.r197.g4f34f9f",
     "description": "A tool for hacking / security testing to JWT.",
     "url": "https://github.com/hahwul/jwt-hack",
     "groups": [
       "webapp",
       "cracker"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "kadimus",
@@ -1573,14 +1573,14 @@
   },
   {
     "name": "katana-pd",
-    "version": "v1.8.0.r100.ge1a9ba74",
+    "version": "v1.8.0.r374.g279bfaad",
     "description": "Crawling and spidering framework.",
     "url": "https://github.com/projectdiscovery/katana",
     "groups": [
       "webapp",
       "scanner"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "kiterunner",
@@ -1786,18 +1786,18 @@
       "webapp",
       "scanner"
     ],
-    "updated": "2019-02-16"
+    "updated": "2026-12-01"
   },
   {
     "name": "malicious-pdf",
-    "version": "v1.0.1.r5.g3409ac7",
+    "version": "v1.1.0.r3.g2eb05af",
     "description": "Generate a bunch of malicious pdf files with phone-home functionality.",
     "url": "https://github.com/jonaslejon/malicious-pdf",
     "groups": [
       "webapp",
       "malware"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-11-30"
   },
   {
     "name": "mando.me",
@@ -2033,7 +2033,7 @@
     "groups": [
       "webapp"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "payloadmask",
@@ -2069,14 +2069,14 @@
   },
   {
     "name": "photon",
-    "version": "v1.2.2.r50.gc8d2566",
+    "version": "v1.2.2.r51.geab9933",
     "description": "Incredibly fast crawler which extracts urls, emails, files, website accounts and much more.",
     "url": "https://github.com/s0md3v/Photon",
     "groups": [
       "webapp",
       "recon"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "php-findsock-shell",
@@ -2240,14 +2240,14 @@
   },
   {
     "name": "pyfiscan",
-    "version": "3009.358d56a",
+    "version": "3010.b9fd06b",
     "description": "Free web-application vulnerability and version scanner.",
     "url": "https://github.com/fgeek/pyfiscan",
     "groups": [
       "webapp",
       "scanner"
     ],
-    "updated": "2026-09-28"
+    "updated": "2026-12-05"
   },
   {
     "name": "python-witnessme",
@@ -2273,14 +2273,14 @@
   },
   {
     "name": "rabid",
-    "version": "v0.3.0.r35.gb242107",
+    "version": "v0.3.0.r41.g7b20118",
     "description": "A CLI tool and library allowing to simply decode all kind of BigIP cookies.",
     "url": "https://noraj.github.io/rabid/",
     "groups": [
       "webapp",
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-05"
   },
   {
     "name": "rapidscan",
@@ -2486,14 +2486,14 @@
   },
   {
     "name": "shuffledns",
-    "version": "851.bc31821",
+    "version": "858.209d66a",
     "description": "A wrapper around massdns written in GO.",
     "url": "https://github.com/projectdiscovery/shuffledns",
     "groups": [
       "webapp",
       "scanner"
     ],
-    "updated": "2026-01-21"
+    "updated": "2026-12-13"
   },
   {
     "name": "sitadel",
@@ -2752,13 +2752,13 @@
   },
   {
     "name": "tidos-framework",
-    "version": "v2.0.beta2.r22.g4098187",
+    "version": "v3.0.r0.gccef7b6",
     "description": "Offensive Web Application Penetration Testing Framework.",
     "url": "https://github.com/0xInfection/TIDoS-Framework",
     "groups": [
       "webapp"
     ],
-    "updated": "2026-01-17"
+    "updated": "2026-12-13"
   },
   {
     "name": "tinja",
@@ -2859,14 +2859,14 @@
   },
   {
     "name": "urx",
-    "version": "0.11.0.r132.g3caebea",
+    "version": "0.11.0.r252.g49ddfcc",
     "description": "Extracts URLs from OSINT Archives for Security Insights.",
     "url": "https://github.com/hahwul/urx",
     "groups": [
       "webapp",
       "recon"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
   },
   {
     "name": "vane",
@@ -2985,7 +2985,7 @@
   },
   {
     "name": "wapiti",
-    "version": "3.3.2.r10.g1e81698",
+    "version": "3.3.7.r5.gc4f0ac3",
     "description": "A vulnerability scanner for web applications.",
     "url": "https://github.com/wapiti-scanner/wapiti",
     "groups": [
@@ -2993,7 +2993,7 @@
       "scanner",
       "fuzzer"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-13"
   },
   {
     "name": "wascan",
@@ -3245,7 +3245,7 @@
       "scanner",
       "fingerprint"
     ],
-    "updated": "2019-02-20"
+    "updated": "2026-12-02"
   },
   {
     "name": "wpprobe",
@@ -3278,7 +3278,7 @@
     "groups": [
       "webapp"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "wssip",
@@ -3433,7 +3433,7 @@
       "scanner",
       "fuzzer"
     ],
-    "updated": "2026-09-14"
+    "updated": "2026-12-02"
   },
   {
     "name": "xsssniper",

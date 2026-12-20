@@ -7,7 +7,7 @@
     "groups": [
       "crypto"
     ],
-    "updated": "2026-04-21"
+    "updated": "2026-12-02"
   },
   {
     "name": "auto-xor-decryptor",
@@ -47,7 +47,7 @@
     "groups": [
       "crypto"
     ],
-    "updated": "2017-05-18"
+    "updated": "2026-12-01"
   },
   {
     "name": "ciphr",
@@ -92,6 +92,17 @@
     "updated": "2020-07-18"
   },
   {
+    "name": "cryptohazemultiforcer",
+    "version": "1.31a",
+    "description": "High performance multihash brute forcer with CUDA support.",
+    "url": "http://www.cryptohaze.com/multiforcer.php",
+    "groups": [
+      "crypto",
+      "cracker"
+    ],
+    "updated": "2016-06-15"
+  },
+  {
     "name": "cryptonark",
     "version": "0.5.7",
     "description": "SSL security checker.",
@@ -109,7 +120,7 @@
     "groups": [
       "crypto"
     ],
-    "updated": "2018-11-14"
+    "updated": "2026-12-01"
   },
   {
     "name": "daredevil",
@@ -238,13 +249,13 @@
   },
   {
     "name": "haiti",
-    "version": "4.0.0.r49.g2b06f11",
+    "version": "4.0.0.r114.g3d8bc5f",
     "description": "Hash type identifier (CLI & lib).",
     "url": "https://noraj.github.io/haiti/",
     "groups": [
       "crypto"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "hash-buster",
@@ -429,13 +440,13 @@
   },
   {
     "name": "libbde",
-    "version": "20260916.r2.gdd48d47",
+    "version": "20260916.r4.ge43dece",
     "description": "A library to access the BitLocker Drive Encryption (BDE) format.",
     "url": "https://github.com/libyal/libbde",
     "groups": [
       "crypto"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "luksipc",
@@ -591,7 +602,7 @@
     "groups": [
       "crypto"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "pwd-hash",
@@ -616,14 +627,14 @@
   },
   {
     "name": "rsactftool",
-    "version": "695.4ffadb0",
+    "version": "727.7b0dc13",
     "description": "RSA tool for ctf - retrieve private key from weak public key and/or uncipher data.",
     "url": "https://github.com/RsaCtfTool/RsaCtfTool",
     "groups": [
       "crypto",
       "cracker"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "rsatool",
@@ -676,7 +687,7 @@
       "crypto",
       "networking"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "sha1collisiondetection",
@@ -697,7 +708,7 @@
       "crypto",
       "misc"
     ],
-    "updated": "2026-09-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "sslyze",
@@ -722,14 +733,14 @@
   },
   {
     "name": "tls-map",
-    "version": "v3.4.0.r3.gd5c7465",
+    "version": "v3.4.0.r14.g87ed58c",
     "description": "CLI & library for TLS cipher suites manipulation.",
     "url": "https://noraj.github.io/tls-map/",
     "groups": [
       "crypto",
       "misc"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
   },
   {
     "name": "tlsenum",
@@ -744,14 +755,14 @@
   },
   {
     "name": "tlsfuzzer",
-    "version": "1961.5eebc44",
+    "version": "1966.51aad6e",
     "description": "SSL and TLS protocol test suite and fuzzer.",
     "url": "https://github.com/tlsfuzzer/tlsfuzzer",
     "groups": [
       "crypto",
       "fuzzer"
     ],
-    "updated": "2026-07-19"
+    "updated": "2026-11-22"
   },
   {
     "name": "tlshelpers",

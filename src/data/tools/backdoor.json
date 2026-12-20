@@ -114,7 +114,7 @@
       "sniffer",
       "windows"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "eggshell",
@@ -134,7 +134,7 @@
     "groups": [
       "backdoor"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "evilpdf",
@@ -155,7 +155,7 @@
       "backdoor",
       "binary"
     ],
-    "updated": "2017-10-18"
+    "updated": "2026-12-01"
   },
   {
     "name": "gobd",
@@ -403,7 +403,7 @@
     "groups": [
       "backdoor"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "shellinabox",
@@ -439,14 +439,14 @@
   },
   {
     "name": "sliver",
-    "version": "v1.7.9.r0.g6cf3ad7",
+    "version": "v1.7.9.r11.g536a8b6",
     "description": "Opensource C2 framework.",
     "url": "https://github.com/BishopFox/sliver",
     "groups": [
       "backdoor",
       "automation"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
   },
   {
     "name": "syringe",
@@ -478,7 +478,7 @@
     "groups": [
       "backdoor"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "tsh-sctp",
@@ -488,7 +488,7 @@
     "groups": [
       "backdoor"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "u3-pwn",
@@ -553,6 +553,6 @@
       "backdoor",
       "webapp"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   }
 ]

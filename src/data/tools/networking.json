@@ -1,13 +1,13 @@
 [
   {
     "name": "adassault",
-    "version": "0.0.4.r29.g7a85b8e",
+    "version": "0.0.4.r36.g8655f31",
     "description": "An Active Directory environments pentest tool complementary to existing ones like NetExec.",
     "url": "https://noraj.github.io/ADAssault/",
     "groups": [
       "networking"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-05"
   },
   {
     "name": "aiengine",
@@ -98,13 +98,13 @@
   },
   {
     "name": "asnmap",
-    "version": "v1.2.0.r0.gab84a74",
+    "version": "v1.2.0.r1.g6ee0efc",
     "description": "Map organization network ranges using ASN information.",
     "url": "https://github.com/projectdiscovery/asnmap",
     "groups": [
       "networking"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-11-22"
   },
   {
     "name": "autovpn",
@@ -115,7 +115,7 @@
       "networking",
       "automation"
     ],
-    "updated": "2021-06-13"
+    "updated": "2026-12-02"
   },
   {
     "name": "buttinsky",
@@ -254,17 +254,17 @@
     "groups": [
       "networking"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "dnsdiag",
-    "version": "v2.10.0.r2.g7bc7ac7",
+    "version": "v2.10.1.r8.gaad7903",
     "description": "DNS Diagnostics and Performance Measurement Tools.",
     "url": "https://dnsdiag.org/",
     "groups": [
       "networking"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-11-22"
   },
   {
     "name": "dnsfilexfer",
@@ -363,14 +363,14 @@
   },
   {
     "name": "exabgp",
-    "version": "nightly.r0.gd6adb5d",
+    "version": "nightly.r1.g924d9b4",
     "description": "The BGP swiss army knife of networking.",
     "url": "https://github.com/Exa-Networks/exabgp",
     "groups": [
       "networking",
       "defensive"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-01"
   },
   {
     "name": "filibuster",
@@ -391,7 +391,7 @@
       "networking",
       "tunnel"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "flowinspect",
@@ -503,14 +503,14 @@
   },
   {
     "name": "infection-monkey",
-    "version": "v2.2.0.r3599.ga55fc8d",
+    "version": "v2.2.0.r3600.gbea2f41",
     "description": "Automated security testing tool for networks.",
     "url": "https://github.com/guardicore/monkey",
     "groups": [
       "networking",
       "automation"
     ],
-    "updated": "2026-01-12"
+    "updated": "2026-11-15"
   },
   {
     "name": "interlace",
@@ -530,7 +530,7 @@
     "groups": [
       "networking"
     ],
-    "updated": "2019-08-24"
+    "updated": "2026-12-02"
   },
   {
     "name": "ipdecap",
@@ -848,7 +848,7 @@
     "groups": [
       "networking"
     ],
-    "updated": "2019-01-26"
+    "updated": "2026-12-02"
   },
   {
     "name": "networkmap",
@@ -988,7 +988,7 @@
       "networking",
       "misc"
     ],
-    "updated": "2021-07-14"
+    "updated": "2026-12-12"
   },
   {
     "name": "phantap",
@@ -1207,14 +1207,14 @@
   },
   {
     "name": "smbclient-ng",
-    "version": "3.1.0.r4.g755200b",
+    "version": "3.2.0.r0.gff5edbd",
     "description": "Interact with SMB shares.",
     "url": "https://github.com/p0dalirius/smbclient-ng",
     "groups": [
       "networking",
       "windows"
     ],
-    "updated": "2026-10-04"
+    "updated": "2026-12-05"
   },
   {
     "name": "sniffer",
@@ -1266,7 +1266,7 @@
     "groups": [
       "networking"
     ],
-    "updated": "2019-12-24"
+    "updated": "2026-12-02"
   },
   {
     "name": "sprayhound",
@@ -1293,14 +1293,14 @@
   },
   {
     "name": "stunner",
-    "version": "v0.5.8.r191.g3842eab",
+    "version": "v0.5.8.r199.g4097379",
     "description": "Test and exploit STUN, TURN and TURN over TCP servers.",
     "url": "https://github.com/firefart/stunner",
     "groups": [
       "networking",
       "webapp"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
   },
   {
     "name": "tcpcopy",
@@ -1350,7 +1350,7 @@
     "groups": [
       "networking"
     ],
-    "updated": "2019-09-08"
+    "updated": "2026-12-02"
   },
   {
     "name": "tcpwatch",
@@ -1547,7 +1547,7 @@
   },
   {
     "name": "zeek-aux",
-    "version": "794.f1f4bc5",
+    "version": "800.5fc29c8",
     "description": "Handy auxiliary programs related to the use of the Zeek Network Security Monitor.",
     "url": "https://github.com/zeek/zeek-aux",
     "groups": [
@@ -1555,6 +1555,6 @@
       "defensive",
       "sniffer"
     ],
-    "updated": "2026-09-28"
+    "updated": "2026-12-13"
   }
 ]

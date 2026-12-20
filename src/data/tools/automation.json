@@ -52,7 +52,7 @@
   },
   {
     "name": "autorecon",
-    "version": "297.e7e98f6",
+    "version": "299.bf40763",
     "description": "A multi-threaded network reconnaissance tool which performs automated enumeration of services.",
     "url": "https://github.com/AutoRecon/AutoRecon",
     "groups": [
@@ -60,7 +60,7 @@
       "recon",
       "scanner"
     ],
-    "updated": "2026-01-12"
+    "updated": "2026-11-15"
   },
   {
     "name": "awsbucketdump",
@@ -107,14 +107,14 @@
   },
   {
     "name": "brutespray",
-    "version": "908.d4e361b",
+    "version": "981.c61bfb0",
     "description": "Brute-Forcing from Nmap output - Automatically attempts default creds on found services.",
     "url": "https://github.com/x90skysn3k/brutespray",
     "groups": [
       "automation",
       "cracker"
     ],
-    "updated": "2026-09-06"
+    "updated": "2026-11-30"
   },
   {
     "name": "brutex",
@@ -140,14 +140,14 @@
   },
   {
     "name": "cewl",
-    "version": "6.2.1.r33.gca01aea",
+    "version": "6.2.1.r35.g544dbee",
     "description": "A custom word list generator.",
     "url": "http://www.digininja.org/projects/cewl.php",
     "groups": [
       "automation",
       "cracker"
     ],
-    "updated": "2026-06-29"
+    "updated": "2026-12-05"
   },
   {
     "name": "cheat-sh",
@@ -238,14 +238,14 @@
   },
   {
     "name": "dorkscout",
-    "version": "1.0.r13.gdd87daf",
+    "version": "1.0.r13.g02c0934",
     "description": "Golang tool to automate google dork scan against the entire internet or specific targets.",
     "url": "https://github.com/R4yGM/dorkscout",
     "groups": [
       "automation",
       "recon"
     ],
-    "updated": "2022-02-20"
+    "updated": "2026-11-23"
   },
   {
     "name": "dracnmap",
@@ -255,7 +255,7 @@
     "groups": [
       "automation"
     ],
-    "updated": "2017-10-12"
+    "updated": "2026-12-01"
   },
   {
     "name": "dumb0",
@@ -277,7 +277,7 @@
       "automation",
       "networking"
     ],
-    "updated": "2019-01-28"
+    "updated": "2026-12-01"
   },
   {
     "name": "easyda",
@@ -289,17 +289,17 @@
       "scanner",
       "recon"
     ],
-    "updated": "2018-11-14"
+    "updated": "2026-12-01"
   },
   {
     "name": "emp3r0r",
-    "version": "v5.6.0.r6.g342eecdf",
+    "version": "v5.14.2.r13.gaf2ace84",
     "description": "Linux post-exploitation framework made by linux user.",
     "url": "https://github.com/jm33-m0/emp3r0r",
     "groups": [
       "automation"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "empire",
@@ -388,14 +388,14 @@
   },
   {
     "name": "harpoon",
-    "version": "388.4bb8250",
+    "version": "389.1835cd7",
     "description": "CLI tool for open source and threat intelligence.",
     "url": "https://github.com/Te-k/harpoon",
     "groups": [
       "automation",
       "recon"
     ],
-    "updated": "2026-05-31"
+    "updated": "2026-11-30"
   },
   {
     "name": "hate-crack",
@@ -504,7 +504,7 @@
       "wireless",
       "cracker"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "lyricpass",
@@ -526,7 +526,7 @@
       "automation",
       "misc"
     ],
-    "updated": "2026-09-14"
+    "updated": "2026-12-02"
   },
   {
     "name": "masscan-automation",
@@ -580,7 +580,7 @@
       "automation",
       "exploitation"
     ],
-    "updated": "2019-12-24"
+    "updated": "2026-12-01"
   },
   {
     "name": "mitmap-old",
@@ -630,7 +630,7 @@
   },
   {
     "name": "nettacker",
-    "version": "0.4.1.r17.g14ef2b4",
+    "version": "0.4.1.r41.g19ae657",
     "description": "Automated Penetration Testing Framework.",
     "url": "https://github.com/OWASP/Nettacker",
     "groups": [
@@ -638,7 +638,7 @@
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-05"
   },
   {
     "name": "nfspy",
@@ -700,13 +700,13 @@
   },
   {
     "name": "panoptic",
-    "version": "262.e138360",
+    "version": "268.4568dfc",
     "description": "A tool that automates the process of search and retrieval of content for common log and config files through LFI vulnerability.",
     "url": "https://github.com/lightos/Panoptic",
     "groups": [
       "automation"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-05"
   },
   {
     "name": "pastejacker",
@@ -857,7 +857,7 @@
       "automation",
       "misc"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "scap-security-guide",
@@ -964,7 +964,7 @@
   },
   {
     "name": "sn1per",
-    "version": "723.24368bd",
+    "version": "724.0e1cbf4",
     "description": "Automated Pentest Recon Scanner.",
     "url": "https://github.com/1N3/Sn1per",
     "groups": [
@@ -973,7 +973,7 @@
       "recon",
       "scanner"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-11-30"
   },
   {
     "name": "sploitctl",
@@ -1005,7 +1005,7 @@
     "groups": [
       "automation"
     ],
-    "updated": "2026-09-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "thefatrat",
@@ -1114,7 +1114,7 @@
       "networking",
       "recon"
     ],
-    "updated": "2019-01-03"
+    "updated": "2026-12-02"
   },
   {
     "name": "voiphopper",

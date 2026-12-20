@@ -1,13 +1,13 @@
 [
   {
     "name": "alterx",
-    "version": "v0.1.0.r17.g3329d23",
+    "version": "v0.1.0.r86.g1e219ee",
     "description": "Fast and customizable subdomain wordlist generator using DSL.",
     "url": "https://github.com/projectdiscovery/alterx",
     "groups": [
       "misc"
     ],
-    "updated": "2026-10-24"
+    "updated": "2026-12-12"
   },
   {
     "name": "archivebox",
@@ -52,14 +52,14 @@
   },
   {
     "name": "azurehound",
-    "version": "3.1.3.r0.gb02d457",
+    "version": "3.1.6.r0.gbebffcc",
     "description": "Azure data exporter for BloodHound.",
     "url": "https://github.com/SpecterOps/AzureHound",
     "groups": [
       "misc",
       "networking"
     ],
-    "updated": "2026-10-24"
+    "updated": "2026-12-12"
   },
   {
     "name": "base64dump",
@@ -140,7 +140,7 @@
     "groups": [
       "misc"
     ],
-    "updated": "2018-11-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "cisco-router-config",
@@ -187,13 +187,13 @@
   },
   {
     "name": "ctf-party",
-    "version": "5.0.0.r58.g8dfd12a",
+    "version": "5.0.0.r65.gd7fd464",
     "description": "A CLI tool & library to enhance and speed up script/exploit writing for CTF players.",
     "url": "https://noraj.github.io/ctf-party/",
     "groups": [
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-05"
   },
   {
     "name": "cve-api",
@@ -213,7 +213,7 @@
     "groups": [
       "misc"
     ],
-    "updated": "2019-08-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "densityscout",
@@ -277,13 +277,13 @@
   },
   {
     "name": "dragonrepo",
-    "version": "1.0.2.r3.g580356b",
+    "version": "1.0.2.r5.g8d94484",
     "description": "Automated penetration testing report generator with command tracking and evidence.",
     "url": "https://github.com/12hrformat/dragonrepo",
     "groups": [
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "dsd",
@@ -354,7 +354,7 @@
     "groups": [
       "misc"
     ],
-    "updated": "2017-07-10"
+    "updated": "2026-12-02"
   },
   {
     "name": "evilgrade",
@@ -368,13 +368,13 @@
   },
   {
     "name": "exrex",
-    "version": "153.f180f21",
+    "version": "174.e43537b",
     "description": "Irregular methods on regular expressions.",
     "url": "https://github.com/asciimoo/exrex",
     "groups": [
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "extracthosts",
@@ -444,7 +444,7 @@
     "groups": [
       "misc"
     ],
-    "updated": "2021-08-09"
+    "updated": "2026-12-02"
   },
   {
     "name": "genlist",
@@ -525,7 +525,7 @@
     "groups": [
       "misc"
     ],
-    "updated": "2019-05-25"
+    "updated": "2026-12-01"
   },
   {
     "name": "gtfo",
@@ -620,13 +620,13 @@
   },
   {
     "name": "imhex",
-    "version": "nightly.r0.g34483cb",
+    "version": "nightly.r0.g752e4f2",
     "description": "A Hex Editor for Reverse Engineers, Programmers and people that value their eye sight when working at 3 AM.",
     "url": "https://github.com/WerWolv/ImHex",
     "groups": [
       "misc"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-13"
   },
   {
     "name": "intelmq",
@@ -698,38 +698,38 @@
       "misc",
       "webapp"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "leo",
-    "version": "40030.ada28bd871",
+    "version": "40900.e0910993c8",
     "description": "Literate programmer's editor, outliner, and project manager.",
     "url": "https://github.com/leo-editor/leo-editor",
     "groups": [
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "magictree",
     "version": "1.3",
-    "description": "A penetration tester productivity tool designed to allow easy and straightforward data consolidation, querying, external command execution and report generation",
+    "description": "A penetration tester productivity tool designed to allow easy and straightforward data consolidation, querying, external command execution and report generation.",
     "url": "https://www.gremwell.com/",
     "groups": [
       "misc"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "mapcidr",
-    "version": "v1.1.97.r247.g7d653d1",
+    "version": "v1.1.97.r296.g3516d2e",
     "description": "Utility program to perform multiple operations for a given subnet/CIDR ranges.",
     "url": "https://github.com/projectdiscovery/mapcidr",
     "groups": [
       "misc",
       "networking"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-12"
   },
   {
     "name": "metaforge",
@@ -746,11 +746,11 @@
     "name": "mibble",
     "version": "2.10.1",
     "description": "An open-source SNMP MIB parser (or SMI parser) written in Java. It can be used to read SNMP MIB files as well as simple ASN.1 files.",
-    "url": "https://www.mibble.org/",
+    "url": "https://github.com/cederberg/mibble/",
     "groups": [
       "misc"
     ],
-    "updated": "2017-06-04"
+    "updated": "2026-12-01"
   },
   {
     "name": "minimodem",
@@ -815,13 +815,13 @@
   },
   {
     "name": "nsearch",
-    "version": "353.bd8205b",
+    "version": "437.ae92b48",
     "description": "Minimal script to help find script into the nse database.",
     "url": "https://github.com/jtibaquira/nsearch",
     "groups": [
       "misc"
     ],
-    "updated": "2020-12-04"
+    "updated": "2026-11-15"
   },
   {
     "name": "one-lin3r",
@@ -855,34 +855,34 @@
   },
   {
     "name": "pass-station",
-    "version": "v3.0.0.r35.g3b196ae",
+    "version": "v3.0.0.r42.gc7ace1b",
     "description": "CLI & library to search for default credentials among thousands of Products / Vendors.",
     "url": "https://noraj.github.io/pass-station/",
     "groups": [
       "misc",
       "recon"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-05"
   },
   {
     "name": "passdetective",
-    "version": "1.0.6.r4.g458f12e",
+    "version": "1.1.0.r1.g11bf1db",
     "description": "Scans shell command history to detect mistakenly written passwords, API keys, and secrets.",
     "url": "https://github.com/aydinnyunus/PassDetective",
     "groups": [
       "misc"
     ],
-    "updated": "2026-01-21"
+    "updated": "2026-11-22"
   },
   {
     "name": "payloadsallthethings",
-    "version": "4.2.r117.g08ea40e",
+    "version": "4.2.r132.ge404f83",
     "description": "A list of useful payloads and bypass for Web Application Security and Pentest/CTF.",
     "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
     "groups": [
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "pdfwalker",
@@ -1037,13 +1037,13 @@
   },
   {
     "name": "python2-exrex",
-    "version": "153.f180f21",
+    "version": "174.e43537b",
     "description": "Irregular methods on regular expressions.",
     "url": "https://github.com/asciimoo/exrex",
     "groups": [
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "python2-google-streetview",
@@ -1123,7 +1123,7 @@
     "groups": [
       "misc"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "reptor",
@@ -1174,7 +1174,7 @@
     "groups": [
       "misc"
     ],
-    "updated": "2026-09-13"
+    "updated": "2026-12-02"
   },
   {
     "name": "schnappi-dhcp",
@@ -1184,7 +1184,7 @@
     "groups": [
       "misc"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "sh00t",
@@ -1198,13 +1198,13 @@
   },
   {
     "name": "shadowfinder",
-    "version": "0.7.1.r0.g215485a",
+    "version": "0.7.1.r1.g5a96f17",
     "description": "Find possible locations of shadows around the world.",
     "url": "https://github.com/bellingcat/ShadowFinder",
     "groups": [
       "misc"
     ],
-    "updated": "2026-09-06"
+    "updated": "2026-12-13"
   },
   {
     "name": "shelling",
@@ -1244,18 +1244,18 @@
     "groups": [
       "misc"
     ],
-    "updated": "2026-09-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "suricata-verify",
-    "version": "suricata.8.0.8.r0.g5ee5412",
+    "version": "suricata.8.0.8.r263.g4c9632f",
     "description": "Suricata Verification Tests - Testing Suricata Output.",
     "url": "https://github.com/OISF/suricata-verify",
     "groups": [
       "misc",
       "ids"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
   },
   {
     "name": "tcpxtract",
@@ -1479,6 +1479,6 @@
     "groups": [
       "misc"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-02"
   }
 ]

@@ -40,7 +40,7 @@
       "cracker",
       "forensic"
     ],
-    "updated": "2018-11-29"
+    "updated": "2026-12-02"
   },
   {
     "name": "against",
@@ -106,13 +106,13 @@
   },
   {
     "name": "bkcrack",
-    "version": "v1.8.1.r53.g980b9ad",
+    "version": "v1.8.1.r68.gee93f35",
     "description": "Crack legacy zip encryption with Biham and Kocher known plaintext attack.",
     "url": "https://github.com/kimci86/bkcrack",
     "groups": [
       "cracker"
     ],
-    "updated": "2026-09-28"
+    "updated": "2026-12-05"
   },
   {
     "name": "bkhive",
@@ -377,6 +377,16 @@
       "cracker"
     ],
     "updated": "2026-01-12"
+  },
+  {
+    "name": "cudahashcat",
+    "version": "2.01",
+    "description": "Worlds fastest WPA cracker with dictionary mutation engine.",
+    "url": "https://hashcat.net/hashcat/",
+    "groups": [
+      "cracker"
+    ],
+    "updated": "2024-11-29"
   },
   {
     "name": "cupp",
@@ -865,7 +875,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2018-10-03"
+    "updated": "2026-12-01"
   },
   {
     "name": "morxcoinpwn",
@@ -875,7 +885,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2018-10-03"
+    "updated": "2026-12-01"
   },
   {
     "name": "morxcrack",
@@ -951,7 +961,7 @@
       "cracker",
       "crypto"
     ],
-    "updated": "2019-09-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "onesixtyone",
@@ -1084,7 +1094,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2019-01-23"
+    "updated": "2026-12-02"
   },
   {
     "name": "php-rfi-payload-decoder",
@@ -1135,7 +1145,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2026-05-04"
+    "updated": "2026-12-02"
   },
   {
     "name": "pwcrack",
@@ -1271,7 +1281,7 @@
       "cracker",
       "forensic"
     ],
-    "updated": "2018-11-29"
+    "updated": "2026-12-02"
   },
   {
     "name": "samdump2",
@@ -1291,7 +1301,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "shreder",
@@ -1449,7 +1459,7 @@
     "groups": [
       "cracker"
     ],
-    "updated": "2018-12-18"
+    "updated": "2026-12-02"
   },
   {
     "name": "sslnuke",
@@ -1543,6 +1553,16 @@
       "cracker"
     ],
     "updated": "2026-01-15"
+  },
+  {
+    "name": "truecrack",
+    "version": "35",
+    "description": "Password cracking for truecrypt(c) volumes.",
+    "url": "http://code.google.com/p/truecrack/",
+    "groups": [
+      "cracker"
+    ],
+    "updated": "2014-05-29"
   },
   {
     "name": "tweetshell",

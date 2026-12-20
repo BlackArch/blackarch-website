@@ -233,13 +233,13 @@
   },
   {
     "name": "fuddly",
-    "version": "0.30.dev.r420.g84b0846",
+    "version": "0.30.dev.r444.g3f2c72d",
     "description": "Fuzzing and Data Manipulation Framework (for GNU/Linux).",
     "url": "https://github.com/k0retux/fuddly",
     "groups": [
       "fuzzer"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-05"
   },
   {
     "name": "fusil",
@@ -306,14 +306,14 @@
   },
   {
     "name": "grammarinator",
-    "version": "523.46322fd",
+    "version": "568.a6a75d5",
     "description": "A random test generator / fuzzer that creates test cases according to an input ANTLR v4 grammar.",
     "url": "https://github.com/renatahodovan/grammarinator",
     "groups": [
       "fuzzer",
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-11-22"
   },
   {
     "name": "grr",
@@ -375,7 +375,7 @@
     "groups": [
       "fuzzer"
     ],
-    "updated": "2016-07-20"
+    "updated": "2026-12-02"
   },
   {
     "name": "ikeprober",
@@ -395,7 +395,7 @@
     "groups": [
       "fuzzer"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-01"
   },
   {
     "name": "kitty-framework",
@@ -467,7 +467,7 @@
     "groups": [
       "fuzzer"
     ],
-    "updated": "2019-08-13"
+    "updated": "2026-12-02"
   },
   {
     "name": "oscanner",
@@ -758,7 +758,7 @@
     "groups": [
       "fuzzer"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "thefuzz",
@@ -810,7 +810,7 @@
     "groups": [
       "fuzzer"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "uniscan",
@@ -847,7 +847,7 @@
       "scanner",
       "webapp"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "webshag",

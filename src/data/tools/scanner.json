@@ -136,7 +136,7 @@
       "scanner",
       "crypto"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-01"
   },
   {
     "name": "atscan",
@@ -195,7 +195,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2019-07-06"
+    "updated": "2026-12-01"
   },
   {
     "name": "bashscan",
@@ -227,7 +227,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2017-01-17"
+    "updated": "2026-12-01"
   },
   {
     "name": "birp",
@@ -251,7 +251,7 @@
       "recon",
       "cracker"
     ],
-    "updated": "2018-12-21"
+    "updated": "2026-12-01"
   },
   {
     "name": "bleah",
@@ -387,14 +387,14 @@
   },
   {
     "name": "cipherscan",
-    "version": "423.30bd239",
+    "version": "428.284d509",
     "description": "A very simple way to find out which SSL ciphersuites are supported by a target.",
     "url": "https://github.com/mozilla/cipherscan",
     "groups": [
       "scanner",
       "crypto"
     ],
-    "updated": "2025-06-14"
+    "updated": "2026-12-05"
   },
   {
     "name": "ciscos",
@@ -408,13 +408,13 @@
   },
   {
     "name": "clair",
-    "version": "2224.34177047",
+    "version": "2240.c9b8fdb7",
     "description": "Vulnerability Static Analysis for Containers.",
     "url": "https://github.com/quay/clair",
     "groups": [
       "scanner"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "climber",
@@ -643,7 +643,7 @@
       "scanner",
       "webapp"
     ],
-    "updated": "2018-11-14"
+    "updated": "2026-12-01"
   },
   {
     "name": "dirscanner",
@@ -726,7 +726,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2026-09-14"
+    "updated": "2026-12-02"
   },
   {
     "name": "dnspredict",
@@ -751,13 +751,13 @@
   },
   {
     "name": "dockerscan",
-    "version": "latest.r117.g8e5d3b3",
+    "version": "latest.r156.g2fa9534",
     "description": "Docker security analysis & hacking tools.",
     "url": "https://github.com/cr0hn/dockerscan",
     "groups": [
       "scanner"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "dorkbot",
@@ -840,7 +840,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2026-09-14"
+    "updated": "2026-12-02"
   },
   {
     "name": "eternal-scanner",
@@ -969,13 +969,13 @@
   },
   {
     "name": "fscan",
-    "version": "v2.2.2.r0.g2ede41d",
+    "version": "v2.2.3.r0.gd9d434f",
     "description": "A Security Auditing Tool.",
     "url": "https://github.com/shadow1ng/fscan",
     "groups": [
       "scanner"
     ],
-    "updated": "2026-10-03"
+    "updated": "2026-12-05"
   },
   {
     "name": "fsnoop",
@@ -1062,14 +1062,14 @@
   },
   {
     "name": "git-dumper",
-    "version": "1.0.9.r8.g2b47da1",
+    "version": "1.0.10.r12.g53bef47",
     "description": "A tool to dump a git repository from a website.",
     "url": "https://github.com/arthaud/git-dumper",
     "groups": [
       "scanner",
       "webapp"
     ],
-    "updated": "2026-09-06"
+    "updated": "2026-12-12"
   },
   {
     "name": "gitrob",
@@ -1097,13 +1097,13 @@
   },
   {
     "name": "glpwnme",
-    "version": "168.7101cd7",
+    "version": "189.9a37e56",
     "description": "GLPI vulnerabilities checking tool.",
     "url": "https://github.com/Orange-Cyberdefense/glpwnme",
     "groups": [
       "scanner"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-12-05"
   },
   {
     "name": "grabbb",
@@ -1113,7 +1113,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2018-11-15"
+    "updated": "2026-12-02"
   },
   {
     "name": "graphql-cop",
@@ -1264,6 +1264,17 @@
     "updated": "2026-01-12"
   },
   {
+    "name": "honeydet",
+    "version": "1.9.1.r8.g1f1329f",
+    "description": "Signature based honeypot detector for SSH, HTTP, Modbus, SNMP and other network services.",
+    "url": "https://github.com/referefref/honeydet",
+    "groups": [
+      "scanner",
+      "recon"
+    ],
+    "updated": "2026-12-12"
+  },
+  {
     "name": "hoppy",
     "version": "1.8.1",
     "description": "A python script which tests http methods for configuration issues leaking information or just to see if they are enabled.",
@@ -1403,6 +1414,18 @@
     "updated": "2021-04-10"
   },
   {
+    "name": "iotaudit",
+    "version": "0.1.44.r0.gf87594c",
+    "description": "Audit smart home devices on your own network: destinations, plaintext vs TLS, open ports, default logins, UPnP and an A-F grade.",
+    "url": "https://github.com/emirmrkaljevic/iotaudit",
+    "groups": [
+      "scanner",
+      "scanner",
+      "recon"
+    ],
+    "updated": "2026-12-12"
+  },
+  {
     "name": "ipscan",
     "version": "3.9.3",
     "description": "A very fast IP address and port scanner.",
@@ -1443,7 +1466,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2017-02-19"
+    "updated": "2026-12-01"
   },
   {
     "name": "knock",
@@ -1648,6 +1671,18 @@
     "updated": "2023-05-21"
   },
   {
+    "name": "logspecter",
+    "version": "1.2.2.r1.g15827c4",
+    "description": "Schema-aware secret scanner, SpecterQL query engine, and blast-radius analyzer for cloud logs.",
+    "url": "https://github.com/Jeffy123-zhu/logspecter",
+    "groups": [
+      "scanner",
+      "code-audit",
+      "forensic"
+    ],
+    "updated": "2026-12-20"
+  },
+  {
     "name": "lotophagi",
     "version": "0.1",
     "description": "a relatively compact Perl script designed to scan remote hosts for default (or common) Lotus NSF and BOX databases.",
@@ -1682,14 +1717,14 @@
   },
   {
     "name": "manspider",
-    "version": "144.ee228a4",
+    "version": "156.db08c40",
     "description": "Spider entire networks for juicy files sitting on SMB shares. Search filenames or file content - regex supported!",
     "url": "https://github.com/blacklanternsecurity/MANSPIDER",
     "groups": [
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "mantra",
@@ -1782,13 +1817,13 @@
   },
   {
     "name": "naabu",
-    "version": "v2.6.1.r143.g6f69a8b",
+    "version": "v2.6.1.r233.g1ec870b",
     "description": "A fast port scanner written in go with focus on reliability and simplicity.",
     "url": "https://github.com/projectdiscovery/naabu",
     "groups": [
       "scanner"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "navgix",
@@ -1945,7 +1980,7 @@
   },
   {
     "name": "nuclei",
-    "version": "v3.11.1.r579.gdf57ae6",
+    "version": "v3.11.1.r1268.g556c98f",
     "description": "A fast tool for configurable targeted scanning based on templates offering massive extensibility and ease of use.",
     "url": "https://github.com/projectdiscovery/nuclei",
     "groups": [
@@ -1954,7 +1989,7 @@
       "recon",
       "fingerprint"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "o-saft",
@@ -1986,7 +2021,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2018-09-06"
+    "updated": "2026-12-01"
   },
   {
     "name": "onionscan",
@@ -2016,14 +2051,14 @@
   },
   {
     "name": "pagodo",
-    "version": "166.3228879",
+    "version": "168.26fbf13",
     "description": "Google dork script to collect potentially vulnerable web pages and applications on the Internet.",
     "url": "https://github.com/opsdisk/pagodo",
     "groups": [
       "scanner",
       "recon"
     ],
-    "updated": "2026-10-25"
+    "updated": "2026-11-15"
   },
   {
     "name": "paketto",
@@ -2089,13 +2124,13 @@
   },
   {
     "name": "peass",
-    "version": "20261029.a596a9f3.r0.g712a4f4",
+    "version": "20261207.948540be.r0.g8cae1ae",
     "description": "Privilege Escalation Awesome Scripts SUITE (with colors).",
     "url": "https://github.com/peass-ng/PEASS-ng",
     "groups": [
       "scanner"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "pentestly",
@@ -2274,14 +2309,14 @@
   },
   {
     "name": "rbac-lookup",
-    "version": "v0.10.3.r0.g46385c5",
+    "version": "v0.10.3.r8.geb5ad2a",
     "description": "A CLI that allows you to easily find Kubernetes roles and cluster roles bound to any user.",
     "url": "https://github.com/FairwindsOps/rbac-lookup",
     "groups": [
       "scanner",
       "recon"
     ],
-    "updated": "2025-08-02"
+    "updated": "2026-12-05"
   },
   {
     "name": "rdp-cipher-checker",
@@ -2371,7 +2406,7 @@
       "scanner",
       "radio"
     ],
-    "updated": "2026-09-14"
+    "updated": "2026-12-02"
   },
   {
     "name": "rtlsdr-scanner",
@@ -2401,7 +2436,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "sandcastle",
@@ -2511,18 +2546,18 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2016-12-31"
+    "updated": "2026-12-02"
   },
   {
     "name": "sdnpwn",
-    "version": "85.0080574",
+    "version": "89.6f9fb65",
     "description": "An SDN penetration testing toolkit.",
     "url": "https://github.com/smythtech/sdnpwn",
     "groups": [
       "scanner",
       "networking"
     ],
-    "updated": "2026-01-13"
+    "updated": "2026-11-30"
   },
   {
     "name": "seat",
@@ -2822,13 +2857,13 @@
   },
   {
     "name": "sslscan2",
-    "version": "777.468b141",
+    "version": "794.27a1663",
     "description": "Tests SSL/TLS enabled services to discover supported cipher suites.",
     "url": "https://github.com/rbsec/sslscan",
     "groups": [
       "scanner"
     ],
-    "updated": "2026-09-28"
+    "updated": "2026-12-05"
   },
   {
     "name": "stacs",
@@ -2849,7 +2884,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2017-04-23"
+    "updated": "2026-12-02"
   },
   {
     "name": "stig-viewer",
@@ -2935,7 +2970,7 @@
     "groups": [
       "scanner"
     ],
-    "updated": "2026-09-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "tachyon-scanner",
@@ -2949,7 +2984,7 @@
   },
   {
     "name": "tactical-exploitation",
-    "version": "101.18209fe",
+    "version": "102.2789e9f",
     "description": "Modern tactical exploitation toolkit.",
     "url": "https://github.com/0xdea/tactical-exploitation",
     "groups": [
@@ -2958,7 +2993,7 @@
       "recon",
       "sniffer"
     ],
-    "updated": "2026-08-24"
+    "updated": "2026-11-22"
   },
   {
     "name": "taipan",
@@ -2983,35 +3018,46 @@
   },
   {
     "name": "tcpcat",
-    "version": "v1.5.0.r42.g739fa9a",
-    "description": "High-performance network reconnaissance and vulnerability intelligence scanner with an eBPF/AF_XDP engine.",
+    "version": "v1.14.0.r2.gc9d7a63",
+    "description": "Network scanner that shows what your servers expose, with an offline AI that explains each open port.",
     "url": "https://github.com/NycolazSec/tcpcat",
     "groups": [
       "scanner",
       "networking"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
+  },
+  {
+    "name": "threat-finder",
+    "version": "0.5.0.r0.g4a5d8d3",
+    "description": "Runtime vulnerability scanner that finds CVEs in running services and ranks them by network exposure.",
+    "url": "https://github.com/offseq/threat-finder",
+    "groups": [
+      "scanner",
+      "defensive"
+    ],
+    "updated": "2026-12-06"
   },
   {
     "name": "titus",
-    "version": "v1.2.11.r15.gbfc5a99",
+    "version": "v1.3.1.r2.g73b41d8",
     "description": "High-performance secrets scanner based on NoseyParker.",
     "url": "https://github.com/praetorian-inc/titus",
     "groups": [
       "scanner",
       "code-audit"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
   },
   {
     "name": "tlsx",
-    "version": "v1.4.3.r3.gf77159c",
+    "version": "v1.5.2.r9.g7ecaded",
     "description": "TLS grabber focused on TLS based data collection.",
     "url": "https://github.com/projectdiscovery/tlsx",
     "groups": [
       "scanner"
     ],
-    "updated": "2026-11-01"
+    "updated": "2026-12-13"
   },
   {
     "name": "topera",

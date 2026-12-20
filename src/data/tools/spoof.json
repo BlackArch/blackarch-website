@@ -74,7 +74,7 @@
       "honeypot",
       "networking"
     ],
-    "updated": "2026-09-14"
+    "updated": "2026-12-02"
   },
   {
     "name": "lans",
@@ -99,14 +99,14 @@
   },
   {
     "name": "mailsend-go",
-    "version": "156.07ba45e",
+    "version": "161.3927af0",
     "description": "A multi-platform command line tool to send mail via SMTP protocol.",
     "url": "https://github.com/muquit/mailsend-go",
     "groups": [
       "spoof",
       "misc"
     ],
-    "updated": "2026-10-31"
+    "updated": "2026-12-12"
   },
   {
     "name": "motsa-dns-spoofing",
@@ -158,7 +158,7 @@
     "groups": [
       "spoof"
     ],
-    "updated": "2017-12-11"
+    "updated": "2026-12-02"
   },
   {
     "name": "spoofy",

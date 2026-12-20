@@ -1,5 +1,15 @@
 [
   {
+    "name": "assetnote-wordlists",
+    "version": "183.6dea231",
+    "description": "Assetnote generated wordlists.",
+    "url": "https://github.com/assetnote/wordlists",
+    "groups": [
+      "wordlist"
+    ],
+    "updated": "2026-03-01"
+  },
+  {
     "name": "country-ip-blocks",
     "version": "6365.1ad7ecd",
     "description": "CIDR country-level IP data, straight from the Regional Internet Registries, updated hourly.",
@@ -20,6 +30,16 @@
       "wordlist"
     ],
     "updated": "2026-03-28"
+  },
+  {
+    "name": "seclists",
+    "version": "2026.2.r111.g91d7294",
+    "description": "A collection of multiple types of lists used during security assessments.",
+    "url": "https://github.com/danielmiessler/SecLists",
+    "groups": [
+      "wordlist"
+    ],
+    "updated": "2026-12-13"
   },
   {
     "name": "wdict",

@@ -7,18 +7,18 @@
     "groups": [
       "wireless"
     ],
-    "updated": "2019-01-25"
+    "updated": "2026-12-02"
   },
   {
     "name": "airgeddon",
-    "version": "v12.02.r0.g700ad7d",
+    "version": "v12.10.r0.g40c6beb",
     "description": "Multi-use bash script for Linux systems to audit wireless networks.",
     "url": "https://github.com/v1s1t0r1sh3r3/airgeddon",
     "groups": [
       "wireless",
       "automation"
     ],
-    "updated": "2026-09-26"
+    "updated": "2026-11-15"
   },
   {
     "name": "airopy",
@@ -315,7 +315,7 @@
     "groups": [
       "wireless"
     ],
-    "updated": "2017-04-08"
+    "updated": "2026-12-01"
   },
   {
     "name": "kismet-earth",
@@ -521,7 +521,7 @@
     "groups": [
       "wireless"
     ],
-    "updated": "2026-09-12"
+    "updated": "2026-12-02"
   },
   {
     "name": "ubitack",
@@ -622,6 +622,17 @@
     "updated": "2024-12-26"
   },
   {
+    "name": "wifit3",
+    "version": "0.8.3",
+    "description": "Wifite but USB-only & cross-platform.",
+    "url": "https://github.com/derv82/wifit3",
+    "groups": [
+      "wireless",
+      "automation"
+    ],
+    "updated": "2026-12-20"
+  },
+  {
     "name": "wifitap",
     "version": "2b16088",
     "description": "WiFi injection tool through tun/tap device.",
@@ -652,7 +663,7 @@
       "wireless",
       "cracker"
     ],
-    "updated": "2019-01-24"
+    "updated": "2026-12-02"
   },
   {
     "name": "wlan2eth",
@@ -662,7 +673,7 @@
     "groups": [
       "wireless"
     ],
-    "updated": "2026-09-14"
+    "updated": "2026-12-02"
   },
   {
     "name": "wpa-bruteforcer",

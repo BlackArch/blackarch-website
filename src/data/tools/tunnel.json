@@ -75,14 +75,14 @@
   },
   {
     "name": "ligolo-ng",
-    "version": "v0.9.2.r0.ge543732",
+    "version": "v0.9.3.r0.g74c7afc",
     "description": "An advanced, yet simple, tunneling tool that uses a TUN interface.",
     "url": "https://github.com/nicocha30/ligolo-ng/releases",
     "groups": [
       "tunnel",
       "networking"
     ],
-    "updated": "2026-09-28"
+    "updated": "2026-12-05"
   },
   {
     "name": "matahari",
@@ -103,7 +103,7 @@
       "tunnel",
       "networking"
     ],
-    "updated": "2018-10-03"
+    "updated": "2026-12-02"
   },
   {
     "name": "multitun",
@@ -178,7 +178,7 @@
     "groups": [
       "tunnel"
     ],
-    "updated": "2016-12-11"
+    "updated": "2026-12-02"
   },
   {
     "name": "xfltreat",
