@@ -39,7 +39,7 @@ Run `strap.sh` once on an Arch install and the repo is added; see [Installation]
 | [blackarch-pkgbuilds](https://github.com/BlackArch/blackarch-pkgbuilds) | PKGBUILD templates |
 | [blackarch-iso](https://github.com/BlackArch/blackarch-iso) | archiso profile layers and ISO build tooling |
 | [blackarch-installer](https://github.com/BlackArch/blackarch-installer) | The official installer |
-| [blackarch-site](https://github.com/BlackArch/blackarch-site) | blackarch.org source, including `strap.sh` |
+| [blackarch-website](https://github.com/BlackArch/blackarch-website) | blackarch.org source, including `strap.sh` |
 
 ## How a package is built
 
@@ -62,5 +62,5 @@ BlackArch is rolling release. Contributors open pull requests titled `<pkgname>:
 The ISO is built with `archiso`. Layers are merged into a single profile: `full` = base + graphical + full, `slim` = base + graphical + slim, `netinstall` = base + netinstall. Later layers override same-path files and package lists are concatenated.
 
 ::: info Sources
-Drawn from the public `blackarch`, `blackarch-iso` and `blackarch-site` repositories (`docs/HOWTO-DEV.md`, `scripts/`, `strap.sh`). Internal details of the build server are not public, so this page stays at the level the repositories document. Corrections are welcome via the edit link below.
+Drawn from the public `blackarch`, `blackarch-iso` and `blackarch-website` repositories (`docs/HOWTO-DEV.md`, `scripts/`, `strap.sh`). Internal details of the build server are not public, so this page stays at the level the repositories document. Corrections are welcome via the edit link below.
 :::
