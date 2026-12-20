@@ -49,9 +49,7 @@ pnpm dev        # dev server with hot reload
 ## Deploying and updating the tools list
 
 `.github/workflows/main.yml` checks and builds every push and pull request. It does not deploy:
-blackarch.org is updated by `./auto.sh` in
-[BlackArch/blackarch-site](https://github.com/BlackArch/blackarch-site), which builds the `main`
-branch of this repository. Before each deploy it syncs the tools list from the BlackArch package
+blackarch.org is updated by running `./auto.sh`. Before each deploy it pulls `main` and syncs the tools list from the BlackArch package
 database, so new, updated and removed packages show up on the site without a commit.
 
 To build the site by hand:
@@ -69,7 +67,7 @@ and also sets the base path, the sitemap, `robots.txt` and the canonical links.
 
 nginx serves blackarch.org from `/var/www/blackarch`, the same folder that holds the package
 repository (`blackarch/`), `keyring/`, `gpgkeys/`, `strap.sh`, `blackarch-mirrorlist`, the guide
-PDFs and the screenshots. `./auto.sh` in BlackArch/blackarch-site builds this site with the
+PDFs and the screenshots. `./auto.sh` pulls `main`, builds the site with the
 commands above and copies it into that folder:
 
 ```bash
@@ -88,9 +86,12 @@ location / {
 error_page 404 /404.html;
 ```
 
-`./auto.sh launch` is for the first deploy: it checks the server, saves the old pages, deploys,
-checks the result and notifies search engines. `./auto.sh check` checks the live site at any time,
-and `./auto.sh rollback` puts the old pages back.
+To deploy every day at 02:00, add this with `crontab -e` (ssh to blackarch.org must work without a
+password):
+
+```
+0 2 * * * /path/to/blackarch-website/auto.sh > /tmp/blackarch-website.log 2>&1
+```
 
 ## Project layout
 
