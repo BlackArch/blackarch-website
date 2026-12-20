@@ -7,7 +7,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 
-- The site is deployed to blackarch.org by `auto.sh` in BlackArch/blackarch-site, which syncs the
+- The site is deployed to blackarch.org by `auto.sh`, which syncs the
   tools list from the BlackArch package database before each deploy. `main-ci` only checks and
   builds; it no longer deploys to GitHub Pages.
 - `pnpm sync:tools` rebuilds the whole tools list from the package database, replacing the separate

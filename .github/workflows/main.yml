@@ -1,7 +1,7 @@
 name: main-ci
 
 # Builds and checks every push and pull request. The site is deployed to
-# blackarch.org by auto.sh in BlackArch/blackarch-site, not from here.
+# blackarch.org by auto.sh, not from here.
 on:
   push:
     branches:
