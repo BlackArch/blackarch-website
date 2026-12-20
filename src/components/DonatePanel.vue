@@ -112,7 +112,7 @@ const wayLinks = [
           <button
             type="button"
             class="addr"
-            @click="copy"
+            @click="copy(BTC_ADDRESS)"
             :aria-label="`${T.copyAddr} ${BTC_ADDRESS}`"
           >
             <code>{{ BTC_ADDRESS }}</code
