@@ -6,6 +6,11 @@ import { join } from "node:path";
 
 const DATABASE = "https://blackarch.org/blackarch/blackarch/os/x86_64/blackarch.db";
 
+// In a blackarch group, but not tools: the distribution's own configuration.
+const NOT_TOOLS = /^(bactl|blackarch-(config-.+|menus|mirrorlist))$/;
+// Groups that are not a category on the site.
+const GROUP_NAMES = { "blackarch-gpu": "blackarch-cracker" };
+
 /** Reads one `%FIELD%` block of a pacman `desc` file as a list of lines. */
 function field(desc, name) {
   const match = desc.match(new RegExp(`%${name}%\\n([\\s\\S]*?)(?:\\n\\n|$)`));
@@ -14,7 +19,8 @@ function field(desc, name) {
 
 /**
  * Downloads and parses the database (needs `tar`).
- * Returns every package in the `blackarch` group, i.e. the tools; the
+ * Returns every package in the `blackarch` group or in a `blackarch-<category>`
+ * group, i.e. the tools (some, like seclists, are only in a category); the
  * repository also carries libraries and helpers that are not listed.
  *
  * @returns {Promise<Map<string, {version: string, description: string, url: string, groups: string[], buildDate: string}>>}
@@ -30,9 +36,10 @@ export async function readTools() {
     for (const entry of readdirSync(dir, { withFileTypes: true })) {
       if (!entry.isDirectory()) continue;
       const desc = readFileSync(join(dir, entry.name, "desc"), "utf8");
-      const groups = field(desc, "GROUPS");
-      if (!groups.includes("blackarch")) continue;
-      tools.set(field(desc, "NAME")[0], {
+      const name = field(desc, "NAME")[0];
+      const groups = field(desc, "GROUPS").map((group) => GROUP_NAMES[group] ?? group);
+      if (NOT_TOOLS.test(name) || !groups.some((group) => /^blackarch(-|$)/.test(group))) continue;
+      tools.set(name, {
         version: field(desc, "VERSION")[0],
         description: field(desc, "DESC").join(" "),
         url: field(desc, "URL")[0] ?? "",
