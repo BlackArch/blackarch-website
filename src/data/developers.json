@@ -26,24 +26,6 @@
     "github": "PedroSFreitas"
   },
   {
-    "name": "Pierre B.",
-    "nickname": "Pi3rrot",
-    "email": "pi3rrot@blackarch.org",
-    "gpg_key": "0x1B6EC0AB4ADEDC63",
-    "role": "Developer, Torrent Master",
-    "github": "pi3rrot",
-    "avatar": "team/pi3rrot.jpg"
-  },
-  {
-    "name": "Sachin S. Kamath",
-    "nickname": "pwnfoo",
-    "email": "pwnfoo@blackarch.org",
-    "gpg_key": "0xF16278F70171823A",
-    "role": "Developer",
-    "github": "pwnfoo",
-    "avatar": "team/pwnfoo.jpg"
-  },
-  {
     "name": "Christopher Downs",
     "nickname": "dualfade",
     "email": "dualfade@blackarch.org",
