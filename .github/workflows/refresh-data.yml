@@ -40,12 +40,12 @@ jobs:
       - name: Refresh the data
         env:
           GITHUB_TOKEN: ${{ github.token }} # read-only use: star counts
+        # A sync that fails (often a 403 from the GitHub API) keeps the data it
+        # had and does not stop the others.
         run: |
-          pnpm sync:tools
-          pnpm sync:mirrors
-          pnpm sync:wiki
-          pnpm sync:stars
-          pnpm sync:links
+          for sync in tools mirrors wiki stars links; do
+            pnpm "sync:$sync" || echo "::warning::sync:$sync failed; keeping its current data."
+          done
           pnpm format
 
       # The pull request is only opened if the site still passes every check.
