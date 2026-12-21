@@ -13,7 +13,11 @@ main()
   pnpm install --frozen-lockfile
   pnpm sync:tools
   pnpm build
-  rsync --chmod "a+rX,ug+w" -avzzl src/.vitepress/dist/ "$DEST"
+  rsync \
+    --chown 'www:www' \
+    --chmod "a+rX,ug+w" \
+    -avzzl \
+    src/.vitepress/dist/ "root@${DEST}"
   exit
 }
 
