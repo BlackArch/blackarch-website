@@ -23,8 +23,7 @@
     "sync:wiki": "node scripts/sync-wiki-docs.mjs",
     "sync:stars": "node scripts/sync-tool-stars.mjs",
     "sync:links": "node scripts/sync-tool-links.mjs",
-    "seo:indexnow": "node scripts/submit-indexnow.mjs",
-    "prepare": "husky"
+    "seo:indexnow": "node scripts/submit-indexnow.mjs"
   },
   "dependencies": {
     "@vueuse/core": "^13.3.0",
@@ -35,16 +34,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
-    "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
     "oxlint": "1.93.0",
     "prettier": "3.3.3"
-  },
-  "lint-staged": {
-    "*.{js,mjs,vue}": [
-      "oxlint",
-      "prettier --write"
-    ],
-    "*.{css,json}": "prettier --write"
   }
 }

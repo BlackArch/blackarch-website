@@ -94,5 +94,14 @@
     "role": "WebDesigner",
     "github": "EisWiesel",
     "avatar": "team/eiswiesel.jpg"
+  },
+  {
+    "name": "Albaraa Habibullah",
+    "nickname": "ru44",
+    "email": "ru44@blackarch.org",
+    "gpg_key": "0xBF200FCA2E0F0982",
+    "role": "WebDesigner",
+    "github": "ru44",
+    "avatar": "team/ru44.jpg"
   }
 ]

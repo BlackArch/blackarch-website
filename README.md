@@ -130,16 +130,12 @@ scripts/                     Maintenance scripts (see below)
 - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org)
   (`feat:`, `fix:`, `chore:`, ...).
 
-## Git hooks and CI
-
-`pnpm install` sets up [husky](https://typicode.github.io/husky/) hooks:
-
-- **pre-commit** formats and lints the staged files (lint-staged, Prettier, oxlint).
-- **commit-msg** checks the message with [commitlint](https://commitlint.js.org).
+## CI
 
 CI (`main-ci`) runs on every push and pull request: formatting check, lint, a check that the
 generated language pages are up to date, and the production build. Pull requests also have their
-commit messages linted. Run `pnpm check` to do the same locally.
+commit messages checked with [commitlint](https://commitlint.js.org). Run `pnpm check` before you
+push to do the same locally.
 
 ## Translating
 
