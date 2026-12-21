@@ -19,9 +19,6 @@ concurrency:
   group: main-ci-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
-env:
-  HUSKY: 0
-
 jobs:
   build:
     runs-on: ubuntu-latest
