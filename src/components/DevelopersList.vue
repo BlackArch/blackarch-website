@@ -63,15 +63,26 @@ const initials = (name) =>
       </div>
       <span class="role">{{ d.role }}</span>
       <a class="mail" :href="`mailto:${d.email}`">{{ d.email }}</a>
-      <button
-        type="button"
-        class="key"
-        @click="copy(d.gpg_key)"
-        :title="`Copy GPG key ${d.gpg_key}`"
-      >
-        <span>GPG</span><code>{{ d.gpg_key }}</code
-        ><em>{{ isCopied(d.gpg_key) ? T.copied : T.copy }}</em>
-      </button>
+      <div class="keys">
+        <button
+          type="button"
+          class="key"
+          @click="copy(d.gpg_key)"
+          :title="`Copy GPG key ${d.gpg_key}`"
+        >
+          <span>GPG</span><code>{{ d.gpg_key }}</code
+          ><em>{{ isCopied(d.gpg_key) ? T.copied : T.copy }}</em>
+        </button>
+        <a
+          v-if="d.gpg_file"
+          class="asc"
+          :href="withBase('/' + d.gpg_file)"
+          :download="d.gpg_file.split('/').pop()"
+          :aria-label="`Download the GPG key file of ${d.nickname}`"
+          :title="`Download ${d.gpg_file.split('/').pop()}`"
+          >.asc</a
+        >
+      </div>
     </article>
   </section>
 </template>
@@ -165,11 +176,31 @@ h3 {
 .mail:hover {
   text-decoration: underline;
 }
+.keys {
+  display: flex;
+  gap: 8px;
+  direction: ltr;
+}
+.asc {
+  flex: none;
+  display: grid;
+  place-items: center;
+  padding: 6px 10px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  font: 11px var(--vp-font-family-mono);
+  text-decoration: none;
+}
+.asc:hover {
+  border-color: var(--vp-c-brand-1);
+}
 .key {
   display: flex;
   align-items: center;
   gap: 8px;
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   padding: 6px 10px;
   background: var(--vp-c-bg);
   border: 1px solid var(--vp-c-divider);
