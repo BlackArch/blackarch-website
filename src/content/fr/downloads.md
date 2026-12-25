@@ -3,6 +3,7 @@ title: Téléchargements
 description: Téléchargez les images ISO « Légère (hors-ligne) » et « Minimale (en-ligne) » de BlackArch Linux, vérifiez leurs sommes de contrôle, trouvez un miroir ou ajoutez le dépôt BlackArch à une installation Arch Linux existante.
 pageClass: wide
 outline: false
+translated: true
 ---
 
 <script setup>
