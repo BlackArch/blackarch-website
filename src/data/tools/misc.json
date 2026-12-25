@@ -1473,12 +1473,12 @@
   },
   {
     "name": "yay",
-    "version": "13.1.0",
+    "version": "13.1.1",
     "description": "Yet another yogurt. Pacman wrapper and AUR helper written in go.",
     "url": "https://github.com/Jguer/yay",
     "groups": [
       "misc"
     ],
-    "updated": "2026-12-02"
+    "updated": "2026-12-22"
   }
 ]

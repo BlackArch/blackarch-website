@@ -3019,14 +3019,14 @@
   },
   {
     "name": "wayparam",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Fetch and normalize parameterized URLs from the Wayback CDX API.",
     "url": "https://github.com/aleff-github/wayparam",
     "groups": [
       "webapp",
       "recon"
     ],
-    "updated": "2026-09-23"
+    "updated": "2026-12-23"
   },
   {
     "name": "wcvs",
