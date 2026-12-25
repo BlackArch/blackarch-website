@@ -54,7 +54,7 @@ jobs:
         run: |
           pnpm gen:locales
           git diff --exit-code -- src || {
-            echo "::error::Language pages are out of date. Run 'pnpm gen:locales' and commit the result."
+            echo "::error::Language pages are out of date. Hand-translated page? Add 'translated: true' to its frontmatter. Otherwise run 'pnpm gen:locales' and commit the result."
             exit 1
           }
 
