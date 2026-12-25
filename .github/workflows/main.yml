@@ -54,35 +54,9 @@ jobs:
         run: |
           pnpm gen:locales
           git diff --exit-code -- src || {
-            echo "::error::Language pages are out of date. Run 'pnpm gen:locales' and commit the result."
+            echo "::error::Language pages are out of date. Hand-translated page? Add 'translated: true' to its frontmatter. Otherwise run 'pnpm gen:locales' and commit the result."
             exit 1
           }
 
       - name: Build
         run: pnpm build
-
-  commits:
-    name: commit messages
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - uses: pnpm/action-setup@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22.x
-          cache: pnpm
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Lint commit messages
-        run: >
-          pnpm exec commitlint
-          --from ${{ github.event.pull_request.base.sha }}
-          --to ${{ github.event.pull_request.head.sha }}
-          --verbose

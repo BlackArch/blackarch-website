@@ -133,8 +133,7 @@ scripts/                     Maintenance scripts (see below)
 ## CI
 
 CI (`main-ci`) runs on every push and pull request: formatting check, lint, a check that the
-generated language pages are up to date, and the production build. Pull requests also have their
-commit messages checked with [commitlint](https://commitlint.js.org). Run `pnpm check` before you
+generated language pages are up to date, and the production build. Run `pnpm check` before you
 push to do the same locally.
 
 ## Translating

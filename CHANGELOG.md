@@ -48,10 +48,9 @@ All notable changes to this project are documented here. The format follows
   Turkish. The interface and search are translated; Italian has full page translations.
 - Scripts to refresh the mirror list (`pnpm sync:mirrors`) and the tool groups (`pnpm sync:wiki`),
   and to generate language page stubs (`pnpm gen:locales`).
-- Tooling: Prettier, oxlint and an `.editorconfig`. CI checks commit messages with commitlint.
-  `pnpm check` runs everything CI runs.
-- CI now checks formatting, lint, generated language pages and commit messages, installs from the
-  frozen lockfile, and deploys exactly the commit that passed.
+- Tooling: Prettier, oxlint and an `.editorconfig`. `pnpm check` runs everything CI runs.
+- CI now checks formatting, lint and generated language pages, installs from the frozen lockfile,
+  and deploys exactly the commit that passed.
 - README with setup, project layout, conventions, translation workflow and data maintenance.
 
 ### Changed
