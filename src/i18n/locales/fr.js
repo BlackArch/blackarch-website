@@ -7,13 +7,13 @@ export default {
     stats: [
       { n: "2800+", l: "paquets d'outils" },
       { n: "x86_64", l: "+ ARM via Arch ARM" },
-      { n: "Rolling", l: "versions via pacman" },
+      { n: "Continue", l: "versions via pacman" },
       { n: "2013", l: "première version" },
     ],
     features: [
       {
         t: "Basé sur Arch",
-        d: "Rolling release, pacman et compatibilité AUR. Pas de fork, pas de versions figées.",
+        d: "Mise à jour continue (Rolling release), pacman et compatibilité AUR. Pas de fork, pas de versions figées.",
       },
       {
         t: "Chaque outil en une commande",
