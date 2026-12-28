@@ -55,7 +55,7 @@
     "name": "icmptx",
     "version": "0.2.r12.g2235866",
     "description": "IP over ICMP tunnel.",
-    "url": "http://thomer.com/icmptx/",
+    "url": "https://thomer.com/icmptx/",
     "groups": [
       "tunnel",
       "networking"

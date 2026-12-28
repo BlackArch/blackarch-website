@@ -771,7 +771,7 @@
     "name": "keimpx",
     "version": "300.37190f4",
     "description": "Tool to verify the usefulness of credentials across a network over SMB.",
-    "url": "http://code.google.com/p/keimpx/",
+    "url": "https://code.google.com/archive/p/keimpx",
     "groups": [
       "cracker"
     ],
@@ -1203,7 +1203,7 @@
     "name": "rdesktop-brute",
     "version": "1.5.0",
     "description": "It connects to windows terminal servers - Bruteforce patch included.",
-    "url": "http://www.rdesktop.org/",
+    "url": "https://www.rdesktop.org/",
     "groups": [
       "cracker"
     ],
@@ -1412,7 +1412,7 @@
     "name": "ssh-privkey-crack",
     "version": "0.4",
     "description": "A SSH private key cracker.",
-    "url": "https://code.google.com/p/lusas/",
+    "url": "https://code.google.com/archive/p/lusas",
     "groups": [
       "cracker"
     ],
@@ -1558,7 +1558,7 @@
     "name": "truecrack",
     "version": "35",
     "description": "Password cracking for truecrypt(c) volumes.",
-    "url": "http://code.google.com/p/truecrack/",
+    "url": "https://github.com/lvaccaro/truecrack",
     "groups": [
       "cracker"
     ],

@@ -203,7 +203,7 @@
     "name": "dmg2img",
     "version": "1.6.7",
     "description": "A CLI tool to uncompress Apple's compressed DMG files to the HFS+ IMG format.",
-    "url": "http://vu1tur.eu.org/tools/",
+    "url": "https://vu1tur.eu.org/tools/",
     "groups": [
       "forensic",
       "misc"
@@ -760,7 +760,7 @@
     "name": "nfex",
     "version": "2.5",
     "description": "A tool for extracting files from the network in real-time or post-capture from an offline tcpdump pcap savefile.",
-    "url": "https://code.google.com/p/nfex/",
+    "url": "https://code.google.com/archive/p/nfex",
     "groups": [
       "forensic",
       "networking"
@@ -1000,7 +1000,7 @@
     "name": "reglookup",
     "version": "1.0.1+svn296.3.r0.gbc96ca3",
     "description": "Command line utility for reading and querying Windows NT registries.",
-    "url": "https://projects.sentinelchicken.org/reglookup",
+    "url": "https://projects.sentinelchicken.org/reglookup/",
     "groups": [
       "forensic"
     ],

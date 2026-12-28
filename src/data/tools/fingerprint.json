@@ -3,7 +3,7 @@
     "name": "asp-audit",
     "version": "2BETA",
     "description": "An ASP fingerprinting tool and vulnerability scanner.",
-    "url": "http://seclists.org/basics/2006/Sep/128",
+    "url": "https://seclists.org/basics/2006/Sep/128",
     "groups": [
       "fingerprint",
       "scanner",

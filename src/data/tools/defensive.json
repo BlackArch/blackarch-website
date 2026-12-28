@@ -49,7 +49,7 @@
     "name": "artillery",
     "version": "1.5.1.r218.g805a5d8",
     "description": "Blue team tool designed to protect Linux and Windows operating systems through multiple methods.",
-    "url": "https://www.trustedsec.com/",
+    "url": "https://trustedsec.com/",
     "groups": [
       "defensive",
       "honeypot"

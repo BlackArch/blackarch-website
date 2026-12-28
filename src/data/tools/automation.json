@@ -928,7 +928,7 @@
     "name": "simple-ducky",
     "version": "20.f15079e",
     "description": "A payload generator.",
-    "url": "https://code.google.com/p/simple-ducky-payload-generator",
+    "url": "https://code.google.com/archive/p/simple-ducky-payload-generator",
     "groups": [
       "automation",
       "exploitation"

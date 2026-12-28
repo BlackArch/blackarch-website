@@ -376,7 +376,7 @@
     "name": "chiron",
     "version": "48.524abe1",
     "description": "An all-in-one IPv6 Penetration Testing Framework.",
-    "url": "http://www.secfu.net/tools-scripts/",
+    "url": "http://secfu.net/",
     "groups": [
       "scanner",
       "networking",
@@ -563,7 +563,7 @@
     "name": "davtest",
     "version": "3.a282c58",
     "description": "Tests WebDAV enabled servers by uploading test executable files, and then (optionally) uploading files which allow for command execution or other actions directly on the target.",
-    "url": "http://code.google.com/p/davtest/",
+    "url": "https://code.google.com/archive/p/davtest",
     "groups": [
       "scanner"
     ],
@@ -604,7 +604,7 @@
     "name": "delldrac",
     "version": "0.1a",
     "description": "DellDRAC and Dell Chassis Discovery and Brute Forcer.",
-    "url": "https://www.trustedsec.com/september-2012/owning-dell-drac-awesome-hack/",
+    "url": "https://trustedsec.com/blog/owning-dell-drac-awesome-hack",
     "groups": [
       "scanner",
       "cracker"
@@ -1032,7 +1032,7 @@
     "name": "gggooglescan",
     "version": "0.4",
     "description": "A Google scraper which performs automated searches and returns results of search queries in the form of URLs or hostnames.",
-    "url": "https://www.morningstarsecurity.com/research/gggooglescan",
+    "url": "https://www.morningstarsecurity.com/wiki/gggooglescan",
     "groups": [
       "scanner"
     ],
@@ -1289,7 +1289,7 @@
     "name": "host-extract",
     "version": "8.0134ad7",
     "description": "Ruby script tries to extract all IP/Host patterns in page response of a given URL and JavaScript/CSS files of that URL.",
-    "url": "https://code.google.com/p/host-extract/",
+    "url": "https://code.google.com/archive/p/host-extract",
     "groups": [
       "scanner",
       "webapp"
@@ -1330,7 +1330,7 @@
     "name": "httpsscanner",
     "version": "1.2",
     "description": "A tool to test the strength of a SSL web server.",
-    "url": "https://code.google.com/p/libre-tools/",
+    "url": "https://code.google.com/archive/p/libre-tools",
     "groups": [
       "scanner",
       "crypto"
@@ -1341,7 +1341,7 @@
     "name": "iaxscan",
     "version": "0.02",
     "description": "A Python based scanner for detecting live IAX/2 hosts and then enumerating (by bruteforce) users on those hosts.",
-    "url": "http://code.google.com/p/iaxscan/",
+    "url": "https://code.google.com/archive/p/iaxscan",
     "groups": [
       "scanner",
       "cracker"
@@ -1640,7 +1640,7 @@
     "name": "littleblackbox",
     "version": "0.1.3",
     "description": "Penetration testing tool, search in a collection of thousands of private SSL keys extracted from various embedded devices.",
-    "url": "http://code.google.com/p/littleblackbox/wiki/FAQ",
+    "url": "https://code.google.com/archive/p/littleblackbox",
     "groups": [
       "scanner",
       "fuzzer",
@@ -1754,7 +1754,7 @@
     "name": "modscan",
     "version": "0.1",
     "description": "A new tool designed to map a SCADA MODBUS TCP based network.",
-    "url": "https://code.google.com/p/modscan/",
+    "url": "https://code.google.com/archive/p/modscan",
     "groups": [
       "scanner",
       "recon"
@@ -2489,7 +2489,7 @@
     "name": "scamper",
     "version": "20240920",
     "description": "A tool that actively probes the Internet in order to analyze topology and performance.",
-    "url": "http://www.caida.org/tools/measurement/scamper/",
+    "url": "https://www.caida.org/catalog/software/scamper/",
     "groups": [
       "scanner",
       "recon",

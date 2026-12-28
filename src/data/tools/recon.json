@@ -192,7 +192,7 @@
     "name": "bing-ip2hosts",
     "version": "1.0.5",
     "description": "Enumerates all hostnames which Bing has indexed for a specific IP address.",
-    "url": "https://www.morningstarsecurity.com/research/bing-ip2hosts",
+    "url": "https://www.morningstarsecurity.com/wiki/bing-ip2hosts",
     "groups": [
       "recon"
     ],
@@ -2646,7 +2646,7 @@
     "name": "whatweb",
     "version": "v0.6.4.r0.gd279d93",
     "description": "Next generation web scanner that identifies what websites are running.",
-    "url": "https://www.morningstarsecurity.com/research/whatweb",
+    "url": "https://www.morningstarsecurity.com/wiki/whatweb",
     "groups": [
       "recon",
       "webapp"

@@ -423,7 +423,7 @@
     "name": "fuzztalk",
     "version": "1.0.0.0",
     "description": "An XML driven fuzz testing framework that emphasizes easy extensibility and reusability.",
-    "url": "https://code.google.com/p/fuzztalk",
+    "url": "https://code.google.com/archive/p/fuzztalk",
     "groups": [
       "windows",
       "fuzzer"

@@ -23,7 +23,7 @@
     "name": "bletchley",
     "version": "0.0.1",
     "description": "A collection of practical application cryptanalysis tools.",
-    "url": "https://code.google.com/p/bletchley/",
+    "url": "https://code.blindspotsecurity.com/trac/bletchley",
     "groups": [
       "crypto"
     ],

@@ -124,7 +124,7 @@
     "name": "javasnoop",
     "version": "1.1",
     "description": "A tool that lets you intercept methods, alter data and otherwise hack Java applications running on your computer.",
-    "url": "https://code.google.com/p/javasnoop/",
+    "url": "https://code.google.com/archive/p/javasnoop",
     "groups": [
       "reversing"
     ],

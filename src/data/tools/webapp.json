@@ -193,7 +193,7 @@
     "name": "bsqlbf",
     "version": "2.7",
     "description": "Blind SQL Injection Brute Forcer.",
-    "url": "http://code.google.com/p/bsqlbf-v2/",
+    "url": "https://code.google.com/archive/p/bsqlbf-v2",
     "groups": [
       "webapp"
     ],
@@ -239,7 +239,7 @@
     "name": "caido-cli",
     "version": "0.57.1",
     "description": "Intercepting proxy to replay, inject, scan and fuzz HTTP requests.",
-    "url": "https://caido.io/",
+    "url": "https://www.caido.io/",
     "groups": [
       "webapp",
       "proxy",
@@ -252,7 +252,7 @@
     "name": "caido-desktop",
     "version": "0.57.1",
     "description": "Intercepting proxy to replay, inject, scan and fuzz HTTP requests.",
-    "url": "https://caido.io/",
+    "url": "https://www.caido.io/",
     "groups": [
       "webapp",
       "proxy",
@@ -1722,7 +1722,7 @@
     "name": "list-urls",
     "version": "0.1",
     "description": "Extracts links from webpage.",
-    "url": "http://www.whoppix.net/",
+    "url": "https://whoppix.net/",
     "groups": [
       "webapp",
       "scanner"
@@ -2533,7 +2533,7 @@
     "name": "skipfish",
     "version": "2.10b",
     "description": "A fully automated, active web application security reconnaissance tool.",
-    "url": "http://code.google.com/p/skipfish/",
+    "url": "https://code.google.com/archive/p/skipfish",
     "groups": [
       "webapp",
       "scanner",
@@ -2829,7 +2829,7 @@
     "name": "urlcrazy",
     "version": "v0.8.2.r0.g78bf6e8",
     "description": "Generate and test domain typos and variations to detect and perform typo squatting, URL hijacking, phishing, and corporate espionage.",
-    "url": "https://www.morningstarsecurity.com/research/urlcrazy",
+    "url": "https://www.morningstarsecurity.com/wiki/urlcrazy",
     "groups": [
       "webapp"
     ],

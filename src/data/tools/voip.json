@@ -222,7 +222,7 @@
     "name": "vsaudit",
     "version": "21.2cbc47b",
     "description": "VOIP Security Audit Framework.",
-    "url": "https://github.com/sonnyattck/vsaudit",
+    "url": "https://github.com/nrvxvn/vsaudit",
     "groups": [
       "voip",
       "scanner",
